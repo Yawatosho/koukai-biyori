@@ -1901,8 +1901,7 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
 
 /* Keep the lettering on the left of the share card outside the frame. */
 .tea-cover, #game[data-phase="title"] .stage > :not(.tea-cover) { display: none; }
-#game[data-phase="title"] .tea-cover {
-  display: block;
+.tea-cover {
   position: absolute;
   inset: 0;
   background: #61432d;
@@ -1920,4 +1919,39 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
 #game[data-phase="intro"] {
   --stage: 48%;
   cursor: pointer;
+}
+
+#game[data-phase="title"] .tea-cover { display: block; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep the tea scene over the office until the first greeting settles. */
+  #game[data-phase="intro"] .tea-cover {
+    display: block;
+    pointer-events: none;
+    z-index: 2;
+    animation: tea-dissolve .62s ease-in-out forwards;
+  }
+  #game[data-phase="intro"] .tea-cover img {
+    animation: tea-soften .62s ease-out forwards;
+  }
+  @keyframes tea-soften {
+    from { filter: none; }
+    55%, to { filter: blur(2.2cqw) brightness(1.12); }
+  }
+  @keyframes tea-dissolve {
+    from { opacity: 1; }
+    to { opacity: 0; visibility: hidden; }
+  }
+  #game[data-phase="intro"] #bubble {
+    animation: greeting-in .4s .14s ease-out both;
+  }
+  @keyframes greeting-in {
+    from { opacity: 0; translate: 0 4px; }
+  }
+  #game[data-phase="intro"] .titlemark { animation: none; }
+  #game[data-phase="intro"] .game-tools {
+    transition: bottom .48s ease-in-out;
+  }
+  @container (min-aspect-ratio: 1/2) {
+    #game[data-phase="intro"] .stage { transition: height .54s ease-in-out; }
+  }
 }

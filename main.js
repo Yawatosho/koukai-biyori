@@ -518,6 +518,8 @@ function showStory(story, phase) {
 function render(initial = false, resume = false) {
   const { current: q, index, rounds } = session;
   const phase = celebration ? 'celebration' : memory ? 'memory' : session.phase;
+  const logoTop = phase === 'intro' && !reducedMotion.matches
+    ? page.querySelector('.titlemark')?.getBoundingClientRect().top : undefined;
   game.dataset.phase = phase;
   const n = index + 1,
     who = presenter(index + firstSpeaker),
@@ -541,6 +543,11 @@ function render(initial = false, resume = false) {
       '<p>ふたりと学ぶ、機関リポジトリ。</p></div>';
     if (phase === 'intro') {
       page.innerHTML = logo;
+      if (logoTop !== undefined) {
+        const mark = page.querySelector('.titlemark');
+        const offset = logoTop - mark.getBoundingClientRect().top;
+        accent(mark, [{translate: '0 ' + offset + 'px'}, {translate: '0 0'}], 580);
+      }
       converse([line('librarian', 'start'), line('detective', 'start')]);
     } else {
       page.innerHTML = logo +
