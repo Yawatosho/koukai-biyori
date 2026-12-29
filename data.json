@@ -1,0 +1,4341 @@
+{
+  "questions": [
+    {
+      "id": "Q01",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリは、機関の研究成果などを収集・保存する役割を持つ。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "研究成果などの収集・保存・公開は機関リポジトリの主要な役割です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q02",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリで一般公開された論文は、学外の人も閲覧できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "一般公開された資料は所属機関の外からも閲覧できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q03",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリに登録できるのは査読済み学術雑誌論文だけである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "紀要や博士論文なども登録対象になり得ます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q04",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリに登録された資料はすべて本文が公開されている。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "メタデータのみ公開される場合もあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q05",
+      "type": "true_false",
+      "category": "OA",
+      "question": "機関リポジトリはオープンアクセスを実現する手段の一つである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "機関リポジトリを通じた公開はグリーンOAの代表的な方法です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q06",
+      "type": "true_false",
+      "category": "OA",
+      "question": "OA雑誌では必ず著者が出版費用を負担する。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "著者に出版費用を求めないOA雑誌もあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q07",
+      "type": "true_false",
+      "category": "OA",
+      "question": "購読型雑誌に掲載された論文でもOAになることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "個別論文のOA出版やリポジトリ公開などの方法があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q08",
+      "type": "true_false",
+      "category": "OA",
+      "question": "APCを支払わなければOAは実現できない。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "リポジトリ公開やAPC不要のOA雑誌などがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q09",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "著者最終稿とは、査読を経て採択された著者の原稿である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "一般に査読後、採択された著者原稿を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q10",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "プレプリントは必ず学術雑誌の査読を経ている。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "査読前に公開されるプレプリントもあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q11",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "PDF形式の論文は必ず出版者版である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "投稿原稿や著者最終稿もPDF形式で保存できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q12",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "原稿のバージョンによって公開条件が異なることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "セルフアーカイブポリシーではバージョン別に条件が定められることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q13",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "同じ出版社の雑誌であれば、セルフアーカイブポリシーは必ず同じである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "雑誌ごとに条件が異なる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q14",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "セルフアーカイブポリシーでは公開可能な原稿バージョンが指定されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "著者最終稿など、公開可能なバージョンが指定されることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q15",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "著者最終稿の公開が認められていれば、出版者版も同じ条件で公開できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "出版者版の公開可否は別途確認が必要です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q16",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "セルフアーカイブポリシーでは出典の明記やリンクが求められることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "公開時に書誌情報や出版者版へのリンクなどが条件となる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q17",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴとは、リポジトリで本文を公開できるまでの公開猶予期間を指すことがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "セルフアーカイブの条件として公開猶予期間が設けられることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q18",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "すべての雑誌のエンバーゴは12か月である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "期間は雑誌やポリシーによって異なります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q19",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴ終了時に本文を自動公開できるリポジトリシステムがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "公開日を事前に設定できるシステムもあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q20",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "インターネットで無料閲覧できる論文は自由に転載できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "無料閲覧できることと転載が許諾されていることは別です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q21",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスが付与された著作物にも著作権は存在する。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "CCライセンスは著作権を前提に一定の利用を許諾する仕組みです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q22",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC BYは条件を守れば商用利用も認めている。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "CC BYは表示などの条件を満たせば商用利用も認めています。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q23",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NCではあらゆる改変が禁止されている。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "NCは非営利利用の条件であり、改変禁止を意味しません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q25",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "タイトル、著者名、出版年はメタデータの例である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "資料を記述する書誌情報はメタデータの一例です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q26",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "DOIが付与された論文は必ず無料で閲覧できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "DOIは識別子であり、無料閲覧を保証するものではありません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q27",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "ORCIDは研究者などの個人を識別するために利用される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "ORCID iDは個人を識別する永続的な識別子です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q28",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "機関リポジトリのメタデータは外部サービスに収集されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "外部サービスがメタデータを収集して検索などに活用することがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q29",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "OAI-PMHは本文ファイルを収集するためのプロトコルである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "OAI-PMHはメタデータのハーベスティングのためのプロトコルです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q30",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データの公開では個人情報や同意の内容への配慮が必要な場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "研究データの性質に応じて個人情報や同意などを確認する必要があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q32",
+      "type": "choice3",
+      "category": "IR基礎",
+      "question": "Institutional Repositoryの略称はどれか。",
+      "option_a": "APC",
+      "option_b": "OA",
+      "option_c": "IR",
+      "answer": "C",
+      "explanation": "Institutional RepositoryはIRと略されます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q34",
+      "type": "choice3",
+      "category": "IR基礎",
+      "question": "タイトルや著者名は閲覧できるが本文は公開されていない状態はどれか。",
+      "option_a": "メタデータのみ公開されている",
+      "option_b": "本文がOAになっている",
+      "option_c": "メタデータも公開されていない",
+      "answer": "A",
+      "explanation": "書誌情報などのメタデータだけが公開される場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q35",
+      "type": "choice3",
+      "category": "OA",
+      "question": "機関リポジトリを通じて論文をOAにする方法は一般に何と呼ばれるか。",
+      "option_a": "ダイヤモンドOA",
+      "option_b": "ゴールドOA",
+      "option_c": "グリーンOA",
+      "answer": "C",
+      "explanation": "リポジトリを通じたOAは一般にグリーンOAと呼ばれます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q36",
+      "type": "choice3",
+      "category": "OA",
+      "question": "APCとは何か。",
+      "option_a": "論文の投稿料（Submission Fee）",
+      "option_b": "雑誌の購読料",
+      "option_c": "論文掲載料（Article Processing Charge）",
+      "answer": "C",
+      "explanation": "APCはArticle Processing Chargeの略です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q37",
+      "type": "choice3",
+      "category": "OA",
+      "question": "著者にも読者にも費用を求めないOA出版は一般に何と呼ばれるか。",
+      "option_a": "グリーンOA",
+      "option_b": "ダイヤモンドOA",
+      "option_c": "ハイブリッドOA",
+      "answer": "B",
+      "explanation": "ダイヤモンドOAは著者・読者に料金を求めないOA出版モデルです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q38",
+      "type": "choice3",
+      "category": "OA",
+      "question": "購読型雑誌で個別の論文をOA出版できる方式は何と呼ばれるか。",
+      "option_a": "ダイヤモンドOA",
+      "option_b": "グリーンOA",
+      "option_c": "ハイブリッドOA",
+      "answer": "C",
+      "explanation": "購読型雑誌にOA出版の選択肢を設ける方式です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q39",
+      "type": "choice3",
+      "category": "原稿バージョン",
+      "question": "査読を経て採択され、出版社による最終組版前の著者原稿はどれか。",
+      "option_a": "投稿原稿（Submitted Version）",
+      "option_b": "著者最終稿（Accepted Manuscript）",
+      "option_c": "出版者版（Version of Record）",
+      "answer": "B",
+      "explanation": "採択された著者原稿はAccepted Manuscriptと呼ばれます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q40",
+      "type": "choice3",
+      "category": "原稿バージョン",
+      "question": "Version of Recordとはどれか。",
+      "option_a": "正式に出版された版",
+      "option_b": "最初に投稿した原稿",
+      "option_c": "採択された著者原稿",
+      "answer": "A",
+      "explanation": "Version of Recordは正式に出版された版を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q42",
+      "type": "choice3",
+      "category": "原稿バージョン",
+      "question": "著者最終稿の公開が認められているが、出版者版の公開根拠がなく、著者から出版者版が届いた。どう対応するか。",
+      "option_a": "出版者版のレイアウトを変更して公開する",
+      "option_b": "出版者版を公開する",
+      "option_c": "著者最終稿の提供を依頼する",
+      "answer": "C",
+      "explanation": "出版者版の公開根拠がない場合は、公開が認められた原稿の提供を依頼します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q43",
+      "type": "choice3",
+      "category": "ポリシー",
+      "question": "セルフアーカイブポリシーは主に何を示すか。",
+      "option_a": "著者などが論文を公開する際の条件",
+      "option_b": "査読者が原稿を評価する際の基準",
+      "option_c": "著者が論文を投稿する際の書式",
+      "answer": "A",
+      "explanation": "公開可能なバージョンや公開先、エンバーゴなどの条件を示します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q46",
+      "type": "choice3",
+      "category": "ポリシー",
+      "question": "セルフアーカイブポリシーが不明な場合、適切な対応はどれか。",
+      "option_a": "著者の希望だけで公開する",
+      "option_b": "契約や権利者への確認などを行う",
+      "option_c": "無料閲覧できれば公開する",
+      "answer": "B",
+      "explanation": "公開根拠を確認することが重要です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q47",
+      "type": "choice3",
+      "category": "エンバーゴ",
+      "question": "セルフアーカイブにおけるエンバーゴとは何か。",
+      "option_a": "公開できる最長期間",
+      "option_b": "公開猶予期間",
+      "option_c": "査読期間",
+      "answer": "B",
+      "explanation": "一定期間が経過するまで公開を猶予する条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q48",
+      "type": "choice3",
+      "category": "エンバーゴ",
+      "question": "出版日から12か月のエンバーゴがあり、出版から6か月経過した。他の条件は満たしており、別の公開根拠はない。いつ公開できるか。",
+      "option_a": "あと6か月後",
+      "option_b": "今すぐ",
+      "option_c": "あと12か月後",
+      "answer": "A",
+      "explanation": "出版日から12か月が経過するまで、あと6か月待つ必要があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q49",
+      "type": "choice3",
+      "category": "エンバーゴ",
+      "question": "エンバーゴが終了したが、他にも公開条件が定められている。どう対応するか。",
+      "option_a": "同じ期間だけさらに待つ",
+      "option_b": "無条件で公開する",
+      "option_c": "他の公開条件も満たしているか確認する",
+      "answer": "C",
+      "explanation": "エンバーゴ終了だけですべての条件を満たしたことにはなりません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q50",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスは主に何を示すか。",
+      "option_a": "学術誌への原稿投稿の条件",
+      "option_b": "著作物の利用を許諾する条件",
+      "option_c": "著作権を譲渡する契約の条件",
+      "answer": "B",
+      "explanation": "CCライセンスは一定の条件のもとで著作物の利用を許諾します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q51",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスのBYは何を意味するか。",
+      "option_a": "非営利",
+      "option_b": "改変禁止",
+      "option_c": "表示",
+      "answer": "C",
+      "explanation": "BYは著作者名などの適切な表示を求める条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q52",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスのNCは何を意味するか。",
+      "option_a": "継承",
+      "option_b": "非営利",
+      "option_c": "改変禁止",
+      "answer": "B",
+      "explanation": "NCはNonCommercialの略で、非営利利用の条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q53",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスのSAは何を意味するか。",
+      "option_a": "継承",
+      "option_b": "著作権の放棄",
+      "option_c": "非営利",
+      "answer": "A",
+      "explanation": "SAはShareAlikeの略で、改変物の共有時に同じライセンス等を求める条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q55",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "DOIの主な役割は何か。",
+      "option_a": "逐次刊行物のタイトルを識別する",
+      "option_b": "対象を永続的に識別する",
+      "option_c": "研究者の所属組織を識別する",
+      "answer": "B",
+      "explanation": "DOIは対象を永続的に識別するための識別子です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q56",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "同姓同名の研究者を区別するために利用できる識別子はどれか。",
+      "option_a": "ORCID",
+      "option_b": "DOI",
+      "option_c": "ISSN",
+      "answer": "A",
+      "explanation": "ORCID iDは研究者などの個人の識別に利用できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q57",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "逐次刊行物を識別するための識別子はどれか。",
+      "option_a": "ISSN",
+      "option_b": "ISBN",
+      "option_c": "ORCID",
+      "answer": "A",
+      "explanation": "ISSNは逐次刊行物などを識別する国際標準番号です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q58",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "複数のリポジトリからメタデータを収集することを何と呼ぶか。",
+      "option_a": "ハーベスティング",
+      "option_b": "セルフアーカイブ",
+      "option_c": "メタデータのマッピング",
+      "answer": "A",
+      "explanation": "メタデータを収集することをハーベスティングと呼びます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q59",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "メタデータのハーベスティングに用いられるプロトコルはどれか。",
+      "option_a": "OpenURL",
+      "option_b": "OAI-PMH",
+      "option_c": "SWORD",
+      "answer": "B",
+      "explanation": "OAI-PMHはメタデータを収集するためのプロトコルです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q60",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "FAIR原則のFは何を意味するか。",
+      "option_a": "Flexible",
+      "option_b": "Findable",
+      "option_c": "Free",
+      "answer": "B",
+      "explanation": "Findableはデータなどが発見可能であることを意味します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q62",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリに登録するには必ずDOIが必要である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "DOIのない資料も登録できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q63",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリでは画像資料を扱うこともできる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "画像なども収集対象になり得ます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q64",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリの公開資料は必ず紙でも所蔵されている。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "電子のみの資料もあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q65",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリでは登録後にメタデータを修正できる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "誤記などを修正できるシステムがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q67",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリの運営方針はすべての機関で同じである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "登録対象や運用方針は機関によって異なります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q68",
+      "type": "true_false",
+      "category": "IR基礎",
+      "question": "機関リポジトリの資料は検索エンジンから発見されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "検索エンジンに索引される場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q70",
+      "type": "choice3",
+      "category": "IR基礎",
+      "question": "大学の紀要を収集・保存し、本文を公開することを主な役割の一つとするシステムはどれか。",
+      "option_a": "図書館の蔵書検索システム（OPAC）",
+      "option_b": "研究者情報データベース",
+      "option_c": "機関リポジトリ",
+      "answer": "C",
+      "explanation": "機関リポジトリは紀要の公開にも利用されます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q72",
+      "type": "choice3",
+      "category": "IR基礎",
+      "question": "本文ファイルが取得された回数を示す利用指標はどれか。",
+      "option_a": "被引用数",
+      "option_b": "ダウンロード数",
+      "option_c": "メタデータ閲覧数",
+      "answer": "B",
+      "explanation": "ダウンロード数は利用状況を示す指標の一つです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q75",
+      "type": "choice3",
+      "category": "IR基礎",
+      "question": "学位授与大学が博士論文の本文を収集・公開する基盤として一般に利用するものはどれか。",
+      "option_a": "研究者情報データベース",
+      "option_b": "図書館の蔵書検索システム（OPAC）",
+      "option_c": "機関リポジトリ",
+      "answer": "C",
+      "explanation": "機関リポジトリは博士論文の公開に利用されます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q76",
+      "type": "true_false",
+      "category": "OA",
+      "question": "ゴールドOAでは出版元で論文がOAとして公開される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "出版元でのOA公開を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q78",
+      "type": "true_false",
+      "category": "OA",
+      "question": "OA論文にも査読を経たものがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "OAと査読の有無は別の事項です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q79",
+      "type": "true_false",
+      "category": "OA",
+      "question": "OA論文は必ずCC BYで公開される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "公開時のライセンスはさまざまです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q80",
+      "type": "true_false",
+      "category": "OA",
+      "question": "転換契約にはOA出版を支援するものがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "購読とOA出版を組み合わせる契約があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q81",
+      "type": "true_false",
+      "category": "OA",
+      "question": "OA論文は引用する際に出典を示す必要がない。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "OAであっても適切な出典表示が必要です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q83",
+      "type": "true_false",
+      "category": "OA",
+      "question": "研究助成機関が成果のOA公開を求める場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "助成条件としてOAを求めることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q84",
+      "type": "choice3",
+      "category": "OA",
+      "question": "OAの実現経路のうち、リポジトリ経由ではなく出版元でOA出版する経路はどれか。",
+      "option_a": "グリーンOA",
+      "option_b": "ゴールドOA",
+      "option_c": "ブロンズOA",
+      "answer": "B",
+      "explanation": "ゴールドOAは出版元でのOA公開です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q86",
+      "type": "choice3",
+      "category": "OA",
+      "question": "公開を遅らせずOAにすることは何と呼ばれるか。",
+      "option_a": "期間限定の無料公開",
+      "option_b": "即時OA",
+      "option_c": "遅延OA",
+      "answer": "B",
+      "explanation": "即時OAは公開猶予を設けない公開です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q88",
+      "type": "choice3",
+      "category": "OA",
+      "question": "OA出版と購読を組み合わせる契約の一種はどれか。",
+      "option_a": "転換契約",
+      "option_b": "論文単位のAPC支払契約",
+      "option_c": "購読のみの契約",
+      "answer": "A",
+      "explanation": "転換契約はOA出版への移行を支える契約です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q89",
+      "type": "choice3",
+      "category": "OA",
+      "question": "研究費の交付条件としてOA方針を定めることがある主体はどれか。",
+      "option_a": "メタデータ集約機関",
+      "option_b": "DOI登録機関",
+      "option_c": "研究助成機関",
+      "answer": "C",
+      "explanation": "研究助成機関がOA方針を定めることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q91",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "著者最終稿と出版者版ではページ番号が異なることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "組版によってページ番号が変わることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q93",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "投稿原稿は査読後に修正されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "査読結果を受けて修正される場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q94",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "著者最終稿は必ずWord形式である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "原稿のファイル形式は一定ではありません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q95",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "出版者版には雑誌の組版が反映されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "出版元による組版が反映される場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q96",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "プレプリントと刊行版でタイトルが異なることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "研究や査読の過程でタイトルが変わることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q98",
+      "type": "true_false",
+      "category": "原稿バージョン",
+      "question": "同じ論文の異なる版は必ず同じDOIを持つ。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "プレプリントなどに別のDOIが付くことがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q99",
+      "type": "choice3",
+      "category": "原稿バージョン",
+      "question": "Submitted Versionとはどれか。",
+      "option_a": "出版者版",
+      "option_b": "投稿原稿",
+      "option_c": "校正刷り",
+      "answer": "B",
+      "explanation": "投稿時点の原稿を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q100",
+      "type": "choice3",
+      "category": "原稿バージョン",
+      "question": "Accepted Manuscriptの略称はどれか。",
+      "option_a": "AM",
+      "option_b": "VoR",
+      "option_c": "SM",
+      "answer": "A",
+      "explanation": "AMは著者最終稿を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q101",
+      "type": "choice3",
+      "category": "原稿バージョン",
+      "question": "Version of Recordの略称はどれか。",
+      "option_a": "AM",
+      "option_b": "SM",
+      "option_c": "VoR",
+      "answer": "C",
+      "explanation": "VoRは正式な刊行版を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q106",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "セルフアーカイブポリシーは変更されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "出版社などが条件を改定する場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q107",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "公開可能なウェブサイトが指定される場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "公開先を限定する条件もあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q108",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "著者の個人サイトでの公開許可は必ず機関リポジトリにも適用される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "公開先によって条件が異なる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q109",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "出版契約は公開条件の確認資料になり得る。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "契約に公開に関する条件が記載されることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q110",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "公開時に指定された文言の記載を求められる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "指定文言が公開条件となることがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q111",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "ポリシーが見つからない場合は無条件に公開できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "公開根拠を別途確認する必要があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q112",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "出版社から個別の公開許諾を得られる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "個別の許諾が公開根拠になる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q113",
+      "type": "true_false",
+      "category": "ポリシー",
+      "question": "雑誌名が変わっても公開条件は必ず変わらない。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "適用される条件を確認する必要があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q121",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴの起算日は出版社によって異なることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "オンライン出版日など起算日には違いがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q122",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴ期間中でもメタデータを公開できる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "本文とメタデータの公開条件は区別されます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q123",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴ期間中は原稿を非公開で登録することも必ず禁止される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "非公開で登録できる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q124",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴが設定されていない雑誌もある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "猶予期間を求めない場合もあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q125",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "エンバーゴの起算日は必ず採択日である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "出版日など別の日が起算日となる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q126",
+      "type": "true_false",
+      "category": "エンバーゴ",
+      "question": "オンライン出版日と冊子体刊行日は異なることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "先行オンライン公開などにより異なる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q127",
+      "type": "choice3",
+      "category": "エンバーゴ",
+      "question": "エンバーゴの終了日を計算するために必要な情報の組み合わせはどれか。",
+      "option_a": "指定された起算日と猶予期間",
+      "option_b": "原稿の受領日と査読期間",
+      "option_c": "指定された起算日と査読期間",
+      "answer": "A",
+      "explanation": "起算日と期間から終了日を確認します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q129",
+      "type": "choice3",
+      "category": "エンバーゴ",
+      "question": "オンライン出版日を起算日とする条件で参照する日はどれか。",
+      "option_a": "リポジトリ登録日",
+      "option_b": "オンライン出版日",
+      "option_c": "原稿受領日",
+      "answer": "B",
+      "explanation": "指定された起算日を用います。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q131",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NDでは条件を守れば改変していない著作物を商用で共有できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "NDは改変物の共有を制限し、商用利用自体は制限しません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q132",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-SAは非営利利用だけを認める。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "SAは継承条件であり商用利用も可能です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q133",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NC-SAには非営利と継承の条件がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "NCとSAの両方が適用されます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q134",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NC-NDでは改変物を自由に共有できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "NDは改変物の共有を認めません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q136",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスは写真にも利用できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "論文以外の著作物にも利用できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q137",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスが付いた論文内の第三者の写真も必ず同じ条件で利用できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "第三者の著作物がライセンス対象外の場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q138",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "著作権を譲渡しても論文の著者であることは変わらない。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "著作者であることと著作権の帰属は別です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q139",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "リポジトリ公開の許諾があれば必ずCCライセンスを付与できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "公開の許諾と第三者への利用許諾の権限は別です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q140",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CC0は著作権等を可能な限り放棄するためのツールである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "CC0は権利を可能な限り放棄するための仕組みです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q141",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "引用には常に著作権者の個別許諾が必要である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "著作権法上の引用の要件を満たせば許諾不要の場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q142",
+      "type": "true_false",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスは著作権法上の例外規定による利用を制限する。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "法令で認められる利用にはライセンス条件は適用されません。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q143",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CCライセンスのNDは何を意味するか。",
+      "option_a": "非営利",
+      "option_b": "改変禁止",
+      "option_c": "継承",
+      "answer": "B",
+      "explanation": "NDは改変した著作物の共有を認めない条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q145",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-SAで改変物を共有するときに必要な条件はどれか。",
+      "option_a": "非営利条件を必ず追加する",
+      "option_b": "同じまたは互換性のあるライセンスを適用する",
+      "option_c": "改変禁止条件を必ず追加する",
+      "answer": "B",
+      "explanation": "SAは改変物の共有時の継承条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q146",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NCで表示等の条件を守る場合、改変物の共有はどう扱われるか。",
+      "option_a": "商用目的に限り認められる",
+      "option_b": "非営利目的でも認められない",
+      "option_c": "非営利目的なら認められる",
+      "answer": "C",
+      "explanation": "NCは非営利の利用を認めます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q147",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NDで表示等の条件を守る場合、共有できるものはどれか。",
+      "option_a": "創作的に改変した著作物",
+      "option_b": "翻訳した著作物",
+      "option_c": "改変していない著作物",
+      "answer": "C",
+      "explanation": "NDは未改変物の共有を認めます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q148",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NC-SAの条件の組み合わせはどれか。",
+      "option_a": "表示・非営利・継承",
+      "option_b": "表示・継承",
+      "option_c": "表示・非営利・改変禁止",
+      "answer": "A",
+      "explanation": "BY・NC・SAの三条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q149",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "CC BY-NC-NDの条件の組み合わせはどれか。",
+      "option_a": "表示・非営利・継承",
+      "option_b": "表示・継承",
+      "option_c": "表示・非営利・改変禁止",
+      "answer": "C",
+      "explanation": "BY・NC・NDの三条件です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q150",
+      "type": "choice3",
+      "category": "著作権・ライセンス",
+      "question": "権利を可能な限り放棄するためのCCのツールはどれか。",
+      "option_a": "CC0",
+      "option_b": "CC BY-ND",
+      "option_c": "CC BY-SA",
+      "answer": "A",
+      "explanation": "CC0は権利放棄のためのツールです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q156",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "一つの資料に複数言語のタイトルを記録できる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "多言語のメタデータを扱える場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q157",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "ISBNとISSNの違いはどれか。",
+      "option_a": "ISBNは逐次刊行物、ISSNは書籍などを識別する",
+      "option_b": "ISBNは研究者、ISSNは研究組織を識別する",
+      "option_c": "ISBNは書籍など、ISSNは逐次刊行物を識別する",
+      "answer": "C",
+      "explanation": "ISBNとISSNは異なる種類の出版物を識別します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q158",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "RORは研究機関などの組織の識別に利用される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "RORは研究組織の識別子です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q159",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "メタデータに著者の所属を記録できる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "所属情報を記録できるスキーマがあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q160",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "同姓同名の著者は必ず同一人物である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "識別子や所属などで区別する必要があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q161",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "論文のページ番号の代わりに記事番号が用いられることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "記事番号を採用する雑誌もあります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q162",
+      "type": "true_false",
+      "category": "メタデータ・識別子",
+      "question": "メタデータの言語情報は資料の検索に役立つ場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "言語による絞り込みなどに利用できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q163",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "書籍などの出版物を識別する番号はどれか。",
+      "option_a": "ISBN",
+      "option_b": "ORCID",
+      "option_c": "ROR",
+      "answer": "A",
+      "explanation": "ISBNは書籍などの識別に使われます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q164",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "研究機関などの組織を識別するものはどれか。",
+      "option_a": "ROR",
+      "option_b": "ISSN",
+      "option_c": "ORCID",
+      "answer": "A",
+      "explanation": "RORは研究組織の識別子です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q165",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "資料の種類を示すメタデータ項目はどれか。",
+      "option_a": "資源タイプ",
+      "option_b": "アクセス権",
+      "option_c": "原稿バージョン",
+      "answer": "A",
+      "explanation": "資源タイプは論文や研究データなどの種類を示します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q166",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "日本のDOI登録機関であるジャパンリンクセンターの略称はどれか。",
+      "option_a": "DataCite",
+      "option_b": "JaLC",
+      "option_c": "Crossref",
+      "answer": "B",
+      "explanation": "JaLCはDOI登録機関です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q167",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "論文の掲載誌を示す情報はどれか。",
+      "option_a": "論文タイトル",
+      "option_b": "出版者名",
+      "option_c": "収録誌名",
+      "answer": "C",
+      "explanation": "収録誌名は掲載誌を示します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q168",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "論文と関連する研究データを結び付けるために役立つ情報はどれか。",
+      "option_a": "著者の識別子",
+      "option_b": "収録誌の識別子",
+      "option_c": "関連資料の識別子",
+      "answer": "C",
+      "explanation": "関連識別子は資料間の関係を示せます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q169",
+      "type": "choice3",
+      "category": "メタデータ・識別子",
+      "question": "資料の主題を表す語を記録するメタデータ項目はどれか。",
+      "option_a": "キーワード",
+      "option_b": "言語",
+      "option_c": "資源タイプ",
+      "answer": "A",
+      "explanation": "キーワードは主題による発見を助けます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q171",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "FAIR原則を満たすデータは必ず無条件で公開される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "必要に応じて認証や認可を伴うアクセスも認められます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q172",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データにもDOIを付与できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "研究データを識別するためにもDOIが利用されます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q173",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データの利用条件をメタデータに記載できる。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "利用条件は再利用に役立つ情報です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q175",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データは論文と同じファイル形式でなければならない。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "データの性質に応じた形式が使われます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q176",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "ハーベスティングで収集されたメタデータは更新されることがある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "収集元の更新を反映できる場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q177",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "JPCOARスキーマはメタデータの記述に利用される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "リポジトリのメタデータ流通に用いられます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q178",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データを引用する際にも出典を示すことが重要である。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "データの出典を明示することで特定や再利用を助けます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q179",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データの公開には共同研究契約の条件が関係する場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "契約による制限を確認する必要がある場合があります。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q180",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "メタデータを集約すれば必ず本文も集約される。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "メタデータの集約と本文の収集は別です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q181",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "FAIR原則のAは何を意味するか。",
+      "option_a": "Accessible（アクセス可能）",
+      "option_b": "Accurate（正確）",
+      "option_c": "Automatic（自動）",
+      "answer": "A",
+      "explanation": "Aは定められた方法でアクセスできることを指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q182",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "FAIR原則のIは何を意味するか。",
+      "option_a": "Identical（同一）",
+      "option_b": "Interoperable（相互運用可能）",
+      "option_c": "Independent（独立）",
+      "answer": "B",
+      "explanation": "Iは異なるシステム等での相互運用可能性を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q183",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "FAIR原則のRは何を意味するか。",
+      "option_a": "Readable（読み取り可能）",
+      "option_b": "Reusable（再利用可能）",
+      "option_c": "Reliable（信頼可能）",
+      "answer": "B",
+      "explanation": "Rは再利用可能性を指します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q184",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "国内の機関リポジトリのメタデータを集約するサービスはどれか。",
+      "option_a": "OpenDOAR",
+      "option_b": "J-STAGE",
+      "option_c": "IRDB",
+      "answer": "C",
+      "explanation": "IRDBは国内リポジトリのメタデータを集約します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q185",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "論文・研究データ・研究課題などを横断検索する国立情報学研究所のサービスはどれか。",
+      "option_a": "KAKEN",
+      "option_b": "CiNii Research",
+      "option_c": "CiNii Books",
+      "answer": "B",
+      "explanation": "CiNii Researchは学術情報の検索サービスです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q186",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "国内の機関リポジトリのメタデータ流通のためにJPCOARが策定したスキーマはどれか。",
+      "option_a": "JPCOARスキーマ",
+      "option_b": "MARC 21",
+      "option_c": "DataCite Metadata Schema",
+      "answer": "A",
+      "explanation": "JPCOARスキーマはメタデータの記述に使われます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q188",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データの管理方法を計画する文書はどれか。",
+      "option_a": "データ管理計画（DMP）",
+      "option_b": "データセットの変更履歴",
+      "option_c": "研究成果のデータ引用リスト",
+      "answer": "A",
+      "explanation": "DMPは研究データの管理方法を計画する文書です。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q189",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "世界のOAリポジトリのディレクトリはどれか。",
+      "option_a": "OpenDOAR",
+      "option_b": "re3data",
+      "option_c": "DOAJ",
+      "answer": "A",
+      "explanation": "OpenDOARはOAリポジトリのディレクトリです。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q190",
+      "type": "choice3",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データの引用と永続的識別子の普及を中心に活動する国際的なDOI登録機関はどれか。",
+      "option_a": "JaLC",
+      "option_b": "Crossref",
+      "option_c": "DataCite",
+      "answer": "C",
+      "explanation": "DataCiteは研究データなどのDOI登録を支援します。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q191",
+      "type": "choice3",
+      "category": "IR基礎",
+      "question": "博士論文の全文を公表できないやむを得ない事由があり、大学の承認を受けた場合、全文に代えて何を公表できるか。",
+      "option_a": "論文の要約",
+      "option_b": "論文の目次",
+      "option_c": "論文の書誌情報のみ",
+      "answer": "A",
+      "explanation": "所定の要件を満たす場合は要約公表が認められます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q195",
+      "type": "choice3",
+      "category": "エンバーゴ",
+      "question": "出版日から6か月の猶予期間があり、他の条件は満たしているが別の公開根拠はない。出版から3か月経過した時点であと何か月待つ必要があるか。",
+      "option_a": "3か月",
+      "option_b": "6か月",
+      "option_c": "9か月",
+      "answer": "A",
+      "explanation": "別の公開根拠がなければ猶予期間の終了を待ちます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q199",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データにアクセス制限があってもメタデータを公開できる場合がある。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "A",
+      "explanation": "本文やデータとメタデータの公開条件は区別できます。",
+      "status": "approved",
+      "source": ""
+    },
+    {
+      "id": "Q200",
+      "type": "true_false",
+      "category": "ハーベスト・研究データ",
+      "question": "研究データの利用許諾は必ず論文と同じである。",
+      "option_a": "○",
+      "option_b": "×",
+      "option_c": "",
+      "answer": "B",
+      "explanation": "データと論文で異なる条件が適用される場合があります。",
+      "status": "approved",
+      "source": ""
+    }
+  ],
+  "voices": [
+    {
+      "id": "librarian_start_01",
+      "speaker": "librarian",
+      "scene": "start",
+      "expression": "talk",
+      "text": "お疲れさまです。今日も一緒に勉強しましょうか。",
+      "filename": "librarian_start_01.wav"
+    },
+    {
+      "id": "librarian_question_01",
+      "speaker": "librarian",
+      "scene": "question",
+      "expression": "explain",
+      "text": "こちらはいかがでしょうか？",
+      "filename": "librarian_question_01.wav"
+    },
+    {
+      "id": "librarian_question_02",
+      "speaker": "librarian",
+      "scene": "question",
+      "expression": "explain",
+      "text": "一緒に考えてみましょう。",
+      "filename": "librarian_question_02.wav"
+    },
+    {
+      "id": "librarian_question_03",
+      "speaker": "librarian",
+      "scene": "question",
+      "expression": "explain",
+      "text": "次はこちらですね。",
+      "filename": "librarian_question_03.wav"
+    },
+    {
+      "id": "librarian_correct_01",
+      "speaker": "librarian",
+      "scene": "correct",
+      "expression": "correct",
+      "text": "大正解です！",
+      "filename": "librarian_correct_01.wav"
+    },
+    {
+      "id": "librarian_correct_02",
+      "speaker": "librarian",
+      "scene": "correct",
+      "expression": "correct",
+      "text": "そのとおりです！",
+      "filename": "librarian_correct_02.wav"
+    },
+    {
+      "id": "librarian_correct_03",
+      "speaker": "librarian",
+      "scene": "correct",
+      "expression": "correct",
+      "text": "ふふっ、素晴らしいですね。",
+      "filename": "librarian_correct_03.wav"
+    },
+    {
+      "id": "librarian_incorrect_01",
+      "speaker": "librarian",
+      "scene": "incorrect",
+      "expression": "encourage",
+      "text": "一緒に確認してみましょう。",
+      "filename": "librarian_incorrect_01.wav"
+    },
+    {
+      "id": "librarian_incorrect_02",
+      "speaker": "librarian",
+      "scene": "incorrect",
+      "expression": "encourage",
+      "text": "ここは覚えておきたいですね。",
+      "filename": "librarian_incorrect_02.wav"
+    },
+    {
+      "id": "librarian_incorrect_03",
+      "speaker": "librarian",
+      "scene": "incorrect",
+      "expression": "encourage",
+      "text": "なるほど、そう思いますよね。",
+      "filename": "librarian_incorrect_03.wav"
+    },
+    {
+      "id": "librarian_explain_01",
+      "speaker": "librarian",
+      "scene": "explain",
+      "expression": "explain",
+      "text": "ここがポイントです。",
+      "filename": "librarian_explain_01.wav"
+    },
+    {
+      "id": "librarian_explain_02",
+      "speaker": "librarian",
+      "scene": "explain",
+      "expression": "explain",
+      "text": "詳しく見てみましょう。",
+      "filename": "librarian_explain_02.wav"
+    },
+    {
+      "id": "librarian_break_01",
+      "speaker": "librarian",
+      "scene": "break",
+      "expression": "talk",
+      "text": "少し休憩しましょうか。",
+      "filename": "librarian_break_01.wav"
+    },
+    {
+      "id": "librarian_resume_01",
+      "speaker": "librarian",
+      "scene": "resume",
+      "expression": "talk",
+      "text": "それでは、続きを始めましょう。",
+      "filename": "librarian_resume_01.wav"
+    },
+    {
+      "id": "librarian_perfect_01",
+      "speaker": "librarian",
+      "scene": "perfect",
+      "expression": "celebrate",
+      "text": "全問正解です！ 私も頑張らないと。",
+      "filename": "librarian_perfect_01.wav"
+    },
+    {
+      "id": "librarian_good_01",
+      "speaker": "librarian",
+      "scene": "good",
+      "expression": "correct",
+      "text": "今日もいい勉強になりましたね。",
+      "filename": "librarian_good_01.wav"
+    },
+    {
+      "id": "librarian_low_01",
+      "speaker": "librarian",
+      "scene": "low",
+      "expression": "encourage",
+      "text": "ふふっ、また一緒に勉強しましょう。",
+      "filename": "librarian_low_01.wav"
+    },
+    {
+      "id": "librarian_end_01",
+      "speaker": "librarian",
+      "scene": "end",
+      "expression": "talk",
+      "text": "今日もお疲れさまでした。",
+      "filename": "librarian_end_01.wav"
+    },
+    {
+      "id": "librarian_tea_01",
+      "speaker": "librarian",
+      "scene": "tea",
+      "expression": "tea",
+      "text": "そろそろ、お茶にしましょうか。",
+      "filename": "librarian_tea_01.wav"
+    },
+    {
+      "id": "detective_start_01",
+      "speaker": "detective",
+      "scene": "start",
+      "expression": "talk",
+      "text": "いいね！ 今日はどんな問題が出るかな？",
+      "filename": "detective_start_01.wav"
+    },
+    {
+      "id": "detective_question_01",
+      "speaker": "detective",
+      "scene": "question",
+      "expression": "explain",
+      "text": "これはどうかな？",
+      "filename": "detective_question_01.wav"
+    },
+    {
+      "id": "detective_question_02",
+      "speaker": "detective",
+      "scene": "question",
+      "expression": "explain",
+      "text": "ちょっと考えてみようか。",
+      "filename": "detective_question_02.wav"
+    },
+    {
+      "id": "detective_question_03",
+      "speaker": "detective",
+      "scene": "question",
+      "expression": "explain",
+      "text": "さてさて、次は？",
+      "filename": "detective_question_03.wav"
+    },
+    {
+      "id": "detective_correct_01",
+      "speaker": "detective",
+      "scene": "correct",
+      "expression": "correct",
+      "text": "やったね！",
+      "filename": "detective_correct_01.wav"
+    },
+    {
+      "id": "detective_correct_02",
+      "speaker": "detective",
+      "scene": "correct",
+      "expression": "correct",
+      "text": "お見事！",
+      "filename": "detective_correct_02.wav"
+    },
+    {
+      "id": "detective_correct_03",
+      "speaker": "detective",
+      "scene": "correct",
+      "expression": "correct",
+      "text": "さすがだね！",
+      "filename": "detective_correct_03.wav"
+    },
+    {
+      "id": "detective_incorrect_01",
+      "speaker": "detective",
+      "scene": "incorrect",
+      "expression": "encourage",
+      "text": "おっと、惜しい！",
+      "filename": "detective_incorrect_01.wav"
+    },
+    {
+      "id": "detective_incorrect_02",
+      "speaker": "detective",
+      "scene": "incorrect",
+      "expression": "encourage",
+      "text": "なるほど、そうだったんだ。",
+      "filename": "detective_incorrect_02.wav"
+    },
+    {
+      "id": "detective_incorrect_03",
+      "speaker": "detective",
+      "scene": "incorrect",
+      "expression": "encourage",
+      "text": "ひとつ勉強になったね。",
+      "filename": "detective_incorrect_03.wav"
+    },
+    {
+      "id": "detective_explain_01",
+      "speaker": "detective",
+      "scene": "explain",
+      "expression": "explain",
+      "text": "ふむふむ、なるほど。",
+      "filename": "detective_explain_01.wav"
+    },
+    {
+      "id": "detective_explain_02",
+      "speaker": "detective",
+      "scene": "explain",
+      "expression": "explain",
+      "text": "ここが大事なんだね。",
+      "filename": "detective_explain_02.wav"
+    },
+    {
+      "id": "detective_break_01",
+      "speaker": "detective",
+      "scene": "break",
+      "expression": "talk",
+      "text": "いいね！ ひと休みしよう。",
+      "filename": "detective_break_01.wav"
+    },
+    {
+      "id": "detective_resume_01",
+      "speaker": "detective",
+      "scene": "resume",
+      "expression": "talk",
+      "text": "さあ、続きを始めよう！",
+      "filename": "detective_resume_01.wav"
+    },
+    {
+      "id": "detective_perfect_01",
+      "speaker": "detective",
+      "scene": "perfect",
+      "expression": "celebrate",
+      "text": "全問正解！ 頼もしい仲間だね！",
+      "filename": "detective_perfect_01.wav"
+    },
+    {
+      "id": "detective_good_01",
+      "speaker": "detective",
+      "scene": "good",
+      "expression": "correct",
+      "text": "いい調子だったね！",
+      "filename": "detective_good_01.wav"
+    },
+    {
+      "id": "detective_low_01",
+      "speaker": "detective",
+      "scene": "low",
+      "expression": "encourage",
+      "text": "知らなかったことが分かるって楽しいね！",
+      "filename": "detective_low_01.wav"
+    },
+    {
+      "id": "detective_end_01",
+      "speaker": "detective",
+      "scene": "end",
+      "expression": "talk",
+      "text": "今日もいい仕事をしたね！",
+      "filename": "detective_end_01.wav"
+    },
+    {
+      "id": "detective_tea_01",
+      "speaker": "detective",
+      "scene": "tea",
+      "expression": "tea",
+      "text": "賛成！ 今日のお菓子は何かな？",
+      "filename": "detective_tea_01.wav"
+    }
+  ],
+  "stories": [
+    {
+      "id": "01",
+      "title": "お茶の好み",
+      "break": [
+        {
+          "speaker": null,
+          "text": "司書さんが三人分のお茶をいれた。",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "探偵さんは、お砂糖二つでしたね",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "さすが、よく覚えてるね",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、いつも一緒に飲んでいますからね。お砂糖はいくつにしますか？",
+          "wraps": [
+            10,
+            10
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "tea"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "detective",
+          "text": "今日は新しい茶葉を買ってきたんだ。飲んでみようよ！",
+          "wraps": [
+            9,
+            8
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": null,
+          "text": "三人で新しいお茶を味わった。",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "……思ったより苦いね",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、今日はお砂糖三つにしましょうか？",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "そうしようかなあ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-smile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "うれしい報告",
+      "break": [
+        {
+          "speaker": null,
+          "text": "遠くの村の花屋さんから便りが届いた。",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "見てください！　この前公開した論文を参考にしたら、月光草が咲いたそうですよ！",
+          "wraps": [
+            15,
+            10
+          ],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "correct"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おー！　きれいな花だね",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-celebrate",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、公開できてよかったですね！",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "detective",
+          "text": "実は、お昼にちょっと買ってきたものがあってさ",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ、月光草の苗ですか？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "私たちも育ててみない？",
+          "wraps": [],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "いいですね！　三人でお世話しましょう！",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "お菓子の誘惑",
+      "break": [
+        {
+          "speaker": null,
+          "text": "司書さんが焼き菓子の入った袋を机に置いた。",
+          "wraps": [
+            13
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "今日はおいしいお菓子がありますよ",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、今食べてもいい？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、お茶の時間までお預けです",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "よーし、仕事頑張ろう！",
+          "wraps": [],
+          "portraits": {
+            "detective": "celebrate",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "お皿には最後の焼き菓子が一つ。",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "さて、どうする？",
+          "wraps": [],
+          "portraits": {
+            "detective": "think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "三等分にしましょうか？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "いや、ここは公平にじゃんけんで！",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、負けませんよ！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "correct"
+          }
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "お昼ごはん",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "今日のお昼、何にしようかなあ",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "私は昨日から決めているんです",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "えっ、昨日から？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、昨日食べた煮込み料理がおいしかったので",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-explain"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "うーん、それもいいなあ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "三人で近くの食堂に行ってきた。",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "お昼ごはん、おいしかったですね！",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "correct"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "うん、あの煮込み料理、また食べたいな",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、結局私と同じものを注文しましたね",
+          "wraps": [
+            13
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "だって、あんなにおいしそうに話すんだもん",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "雨の日",
+      "break": [
+        {
+          "speaker": null,
+          "text": "窓の外で雨が降り始めた。",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "あっ、雨だ。今日は傘を持ってきてないんだよね",
+          "wraps": [
+            6,
+            5
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ。それなら帰りは私の傘に入ってください",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-explain"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "三人で一本の傘？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、ちょっと狭いかもしれませんね",
+          "wraps": [
+            4
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "窓の外に日が差してきた。",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、雨が上がったよ！",
+          "wraps": [],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "よかったですね！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-celebrate"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "これなら帰りに寄り道できそうだね",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "せっかくですし、三人で少しお散歩しませんか？",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "talk"
+          }
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "探しもの",
+      "break": [
+        {
+          "speaker": "librarian",
+          "text": "困りました。愛用のペンが見当たらなくて……",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、事件だね。よし、三人で探そう！",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "correct",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ありがとうございます。心強いです！",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "correct"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "detective",
+          "text": "あれ？　司書さん、胸ポケットに入ってるのは？",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "あっ、ありました！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "ふふっ、難事件だったねえ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "お二人とも、ご協力ありがとうございました！",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "新しいパン屋さん",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "通りの角に、新しいパン屋さんができたんだよ",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ、知りませんでした！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "今朝通ったら、すっごくいい香りがしてさ",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "それは気になりますね。お昼に三人で行ってみませんか？",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "talk"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "テーブルには、買ってきたパンが並んでいる。",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "このリンゴのパン、とてもおいしいです！",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "correct"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "こっちのチーズのパンもいいよ。少し食べてみる？",
+          "wraps": [
+            15
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ぜひ！　私のもどうぞ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-explain"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "三人だと、いろんな味が楽しめていいね！",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "encourage",
+            "librarian": "side-smile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "きれいな机",
+      "break": [
+        {
+          "speaker": null,
+          "text": "探偵さんが机の上を片付けている。",
+          "wraps": [
+            5
+          ],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ、今日はずいぶん念入りですね",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "たまにはきれいにしようと思ってね",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "それなら、私もお手伝いします！",
+          "wraps": [
+            5
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-celebrate"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "よし、三人で執務室をきれいにしよう！",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "celebrate",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "執務室がすっかり片付いた。",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "うん、これからは毎日この状態を維持するぞ！",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "correct",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "素晴らしいです！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-celebrate"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "……あんまり期待しないでね？",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、応援していますよ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "おそろいのカップ",
+      "break": [
+        {
+          "speaker": null,
+          "text": "司書さんが机に三つのティーカップを並べた。",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "じゃーん！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "correct"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、新しいカップ？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "三人で使いたいと思って、買ってきたんです",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "色違いなんだ！　いいねえ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-celebrate",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "今日は新しいカップでお茶の時間。",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "いいねえ、これ。私専用って感じがする",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "気に入っていただけましたか？",
+          "wraps": [
+            5
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "うん！　これから毎日使うよ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、三人おそろいですね！",
+          "wraps": [
+            4
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "tea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "遠くからの問い合わせ",
+      "break": [
+        {
+          "speaker": null,
+          "text": "遠くの街の研究者から問い合わせが届いた。",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "公開した論文に載っている地図について、質問があるみたいだね",
+          "wraps": [
+            12,
+            7
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "もう少し詳しい地図を探していらっしゃるんですね",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "関連する論文も調べてみようか",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "そうですね。三人で探してみましょう！",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "correct"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "librarian",
+          "text": "先ほどの研究者さんから、お返事が届きましたよ",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、どうだった？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "探していた地図が見つかったそうです！",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-explain"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "よかった！　頑張って探したかいがあったね",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-celebrate",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、うれしいですね！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "お菓子作り",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "今日は私がお菓子を持ってきたよ！",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ、おいしそうなクッキーですね",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "昨日、自分で焼いたんだ。形はちょっと不ぞろいだけどね",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "すごいです！　お茶の時間が楽しみですね",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "celebrate"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "librarian",
+          "text": "んー！　とってもおいしいです！",
+          "wraps": [
+            4
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-celebrate"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "ほんと？　よかったあ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "今度、作り方を教えていただけませんか？",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "もちろん！　三人で作ったら楽しそうだね",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "眠たい午後",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "うーん、眠い……",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "お昼ごはんをたくさん食べましたからね",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "司書さんは眠くならないの？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "実は私も少し……。三人でお散歩でもしましょうか？",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "talk"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "中庭を一周して、執務室に戻ってきた。",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "あー、すっきりした！",
+          "wraps": [],
+          "portraits": {
+            "detective": "encourage",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "歩いたら、なんだかお腹が空いてきました",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "えっ、もう？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、お茶の時間にしましょう！",
+          "wraps": [
+            4
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "tea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "休日の予定",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "今度のお休み、街の市場に行こうと思ってるんだ",
+          "wraps": [
+            7,
+            5
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ！　私も気になっているお店があるんです",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "じゃあ、一緒に行こうよ。三人で！",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "いいですね！　楽しみです",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-celebrate"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "detective",
+          "text": "まずパン屋さんに行って、雑貨屋さんに寄って……",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "お花屋さんにも寄りたいです！",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "もちろん！　あと、お昼はどこにしようか？",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、今から楽しみで仕方ありませんね",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-tea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "ちょっとした記念日",
+      "break": [
+        {
+          "speaker": "librarian",
+          "text": "今月の論文公開件数、目標に達しましたよ！",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "correct"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おー！　やったね！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-celebrate",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "三人で頑張った成果ですね",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "これはお祝いしないと！",
+          "wraps": [],
+          "portraits": {
+            "detective": "correct",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "探偵さんが小さなケーキを三つ買ってきた。",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "さあ、どれにする？",
+          "wraps": [],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ！　どれもおいしそうですね",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "今月もお疲れさまってことで！",
+          "wraps": [
+            3
+          ],
+          "portraits": {
+            "detective": "encourage",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、お二人とも、ありがとうございます！",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "花のある職場",
+      "break": [
+        {
+          "speaker": null,
+          "text": "司書さんが小さな花束を持ってきた。",
+          "wraps": [
+            5
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "通勤途中に、きれいなお花を見つけたんです",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "いいねえ。どこに飾ろうか？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "窓辺も素敵ですし、机の上もいいですね",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "三人からよく見えるところがいいね",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "窓辺に花を飾った。",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "いつもの部屋なのに、なんだか雰囲気が変わったね",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、お仕事中もお花が見えると楽しいですね",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "今度は私も何か買ってこようかな",
+          "wraps": [
+            5
+          ],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "楽しみにしています！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-celebrate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "お気に入りの本",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "昨日読んだ推理小説が、すっごく面白かったんだよ！",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ、どんなお話ですか？",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "古いお屋敷で、宝石がなくなる事件なんだけどね",
+          "wraps": [
+            7,
+            7
+          ],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "面白そうですね！　私も読んでみたいです",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-celebrate"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "detective",
+          "text": "それでね、実は犯人が……",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-explain",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "わーっ！　探偵さん、そこは内緒にしてください！",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-empathy"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "あっ、ごめんごめん！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、読んだら三人でお話ししましょうね",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "talk"
+          }
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "大きなお届けもの",
+      "break": [
+        {
+          "speaker": null,
+          "text": "研究者から、公開を依頼したい論文がたくさん届いた。",
+          "wraps": [
+            14
+          ],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "一件、二件、三件……。おお、今日は多いね！",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "これは忙しくなりそうですね",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "よし、三人で手分けして頑張ろう！",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "correct",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "はい！　よろしくお願いします！",
+          "wraps": [
+            4
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "correct"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "予定していた作業が無事に終わった。",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "あー、終わったあ！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-celebrate",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "お二人とも、お疲れさまでした！",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、今日のお菓子、いつもより大きくない？",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-empathy",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、今日はたくさん頑張りましたからね！",
+          "wraps": [
+            11
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "tea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "お茶のいれ方",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "今日は私がお茶をいれてみようかな",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "side-talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ！　では、おいしくいれるコツをお教えしますね",
+          "wraps": [
+            7,
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-explain"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おっ、お願いします！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まずは、お湯の温度が大切なんです",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-explain"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "detective",
+          "text": "さあ、どうぞ！　お味はいかがでしょう？",
+          "wraps": [
+            8
+          ],
+          "portraits": {
+            "detective": "tea",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "まあ、とてもおいしいです！",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "ほんと？　私、お茶の才能があるかも",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "side-tea"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、明日もお願いしていいですか？",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "任せて！",
+          "wraps": [],
+          "portraits": {
+            "detective": "correct",
+            "librarian": "side-smile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "寒い朝",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "今日は寒いねえ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-think",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "本当ですね。手が冷たくなってしまいました",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-think"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "こうしてると温かいよ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": null,
+          "text": "探偵さんが温かいカップを両手で包んだ。",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、私もそうしましょう",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-tea"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": "librarian",
+          "text": "今日は温かいミルクにしてみました",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "tea"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "おー、温まるねえ",
+          "wraps": [],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "少し蜂蜜も入れてあるんですよ",
+          "wraps": [
+            5
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-explain"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "あー、幸せ。もうちょっと休憩しててもいい？",
+          "wraps": [
+            12
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、飲み終わるまでですよ",
+          "wraps": [
+            4
+          ],
+          "portraits": {
+            "detective": "side-tea",
+            "librarian": "side-smile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "今日もお疲れさま",
+      "break": [
+        {
+          "speaker": "detective",
+          "text": "今日の仕事もあと少しだね！",
+          "wraps": [],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-listen"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "そうですね。もうひと頑張りです！",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-talk"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "終わったら、三人でおいしいものでも食べに行かない？",
+          "wraps": [
+            6,
+            11
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "いいですね！　頑張りましょう！",
+          "wraps": [
+            7
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        }
+      ],
+      "tea": [
+        {
+          "speaker": null,
+          "text": "今日の仕事が無事に終わった。",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "お二人とも、今日もお疲れさまでした！",
+          "wraps": [
+            6
+          ],
+          "portraits": {
+            "detective": "side-smile",
+            "librarian": "celebrate"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "お疲れさま！　さあ、何を食べに行こうか？",
+          "wraps": [
+            10
+          ],
+          "portraits": {
+            "detective": "talk",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "librarian",
+          "text": "ふふっ、歩きながら考えましょうか",
+          "wraps": [
+            9
+          ],
+          "portraits": {
+            "detective": "side-listen",
+            "librarian": "side-smile"
+          }
+        },
+        {
+          "speaker": "detective",
+          "text": "よし、三人で出発だ！",
+          "wraps": [],
+          "portraits": {
+            "detective": "celebrate",
+            "librarian": "encourage"
+          }
+        }
+      ]
+    }
+  ]
+}

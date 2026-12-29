@@ -1,0 +1,12 @@
+<svg viewBox="0 0 100 84" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="g" x2=".3" y2="1"><stop stop-color="#fff3ca"/><stop offset=".56" stop-color="#ffda97"/><stop offset="1" stop-color="#cb9258"/></linearGradient>
+ <path id="leaf" d="M0 0Q-9-5-6-12Q1-7 0 0M0 0Q-1-9 5-12Q7-6 0 0"/>
+ <g id="branch"><path fill="none" stroke="#edc487" d="M48 79Q4 68 6 30"/><use href="#leaf" transform="translate(7 42) rotate(-9)"/><use href="#leaf" transform="translate(10 52) rotate(-19)"/><use href="#leaf" transform="translate(16 61) rotate(-30)"/><use href="#leaf" transform="translate(23 68) rotate(-45)"/><use href="#leaf" transform="translate(33 74) rotate(-52)"/><use href="#leaf" transform="translate(44 78) rotate(-67)"/></g>
+</defs>
+<g fill="url(#g)">
+ <path fill="none" stroke="#f2ca89" stroke-width="1.5" d="M7 30C20-7 80-7 93 30"/>
+ <use href="#branch"/><use href="#branch" transform="translate(100) scale(-1 1)"/>
+ <path d="M25 34h2v21q16-1 23 4 8-5 23-4V34h2v24q-21-1-25 5-4-6-25-5zM30 30q12-1 18 3v23q-8-5-18-4zM70 30q-12-1-18 3v23q8-5 18-4z"/>
+ <path d="M50 29q-6-8 0-16 6 8 0 16m-1 3q-8 0-10-10 9 3 10 10m2 0q8 0 10-10-9 3-10 10"/>
+</g></svg>

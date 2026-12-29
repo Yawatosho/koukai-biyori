@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- ga4:start -->
+<script>
+  (() => {
+    if (!['https:', 'http:'].includes(location.protocol) ||
+        ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) return;
+
+    const measurementId = 'G-J6NS8CCNWN';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', measurementId);
+
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.append(tag);
+  })();
+</script>
+<!-- ga4:end -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>きょうもふたりと公開日和。</title>
+<meta name="theme-color" content="#294644">
+<meta name="description" content="ふたりと学ぶ、機関リポジトリ。知識解放局の探偵さん、司書さんと一緒に、今日も小さな勉強会。">
+<link rel="canonical" href="https://yawatosho.github.io/koukai-biyori/">
+<meta property="og:title" content="きょうもふたりと公開日和。|ふたりと学ぶ、機関リポジトリ。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://yawatosho.github.io/koukai-biyori/">
+<meta property="og:description" content="知識解放局の司書さんと探偵さんと一緒に、機関リポジトリのクイズに挑戦。勉強会のあとは、三人でお茶の時間です。">
+<meta property="og:image" content="https://yawatosho.github.io/koukai-biyori/art/ogp.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="きょうもふたりと公開日和。窓辺の執務室で、紅茶とお菓子を囲んで笑う司書さんと探偵さん。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://yawatosho.github.io/koukai-biyori/art/ogp.png">
+<meta name="twitter:image:alt" content="窓辺の執務室で、紅茶とお菓子を囲んで笑う司書さんと探偵さん。">
+<link rel="apple-touch-icon" sizes="180x180" href="art/apple-touch-icon.png">
+<link rel="icon" href="art/crest.svg">
+<link rel="stylesheet" href="style.css?v=10">
+<link rel="preload" as="image" href="art/detective-encourage.webp">
+<link rel="preload" as="image" href="art/librarian-talk.webp">
+<script type="module" src="main.js?v=12"></script>
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2L15 8.6L22 9.6L17 14.6L18.2 22L12 18.5L5.8 22L7 14.6L2 9.6L9 8.6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="log-icon" viewBox="0 0 24 24"><path d="M3 4H21V17H10L5 21V17H3ZM7 9H17M7 13H14" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <linearGradient id="vermilion" x2=".42" y2="1">
+    <stop stop-color="#cf7953"/><stop offset=".48" stop-color="#b15236"/><stop offset="1" stop-color="#943f2c"/>
+  </linearGradient>
+  <linearGradient id="evergreen" x2=".42" y2="1">
+    <stop stop-color="#557d76"/><stop offset=".48" stop-color="#365e5c"/><stop offset="1" stop-color="#254544"/>
+  </linearGradient>
+  <symbol id="answer-circle" viewBox="0 0 144 80">
+    <circle cx="72" cy="40" r="25" fill="none" stroke="url(#vermilion)" stroke-width="7.5"/>
+  </symbol>
+  <symbol id="answer-cross" viewBox="0 0 144 80">
+    <path fill="url(#evergreen)" d="M50 24Q47 21 50 18Q53 15 56 18L72 35L88 18Q91 15 94 18Q97 21 94 24L77 40L94 56Q97 59 94 62Q91 65 88 62L72 45L56 62Q53 65 50 62Q47 59 50 56L67 40Z"/>
+  </symbol>
+  <filter id="title-ink" color-interpolation-filters="sRGB">
+    <feColorMatrix type="matrix" values="0 0 0 0 .094
+      0 0 0 0 .239
+      0 0 0 0 .208
+      -.33 -.65 -.15 0 1.03"/>
+  </filter>
+  <symbol id="book" viewBox="0 0 32 26"><path fill="currentColor" d="M3 4H1v20h12q3 3 6 0h12V4h-2v18h-9q-4 0-4 1-1-1-4-1H3zM5 2q7-2 10 1v18q-2-2-10-1zM27 2q-7-2-10 1v18q2-2 10-1z"/></symbol>
+  <symbol id="journal-icon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6 2h14v16H6a2 2 0 0 0 0 4h14M4 20V4q0-2 2-2m13 16v4M8 2v16"/><path d="M12 2v9l2.5-2 2.5 2V2" fill="currentColor"/></g></symbol>
+  <symbol id="lock" viewBox="0 0 20 22"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="9" width="14" height="11" rx="2"/><path d="M6 9V6a4 4 0 0 1 8 0v3m-4 4v3"/></g></symbol>
+  <symbol id="continue" viewBox="0 0 32 32"><path d="M2 8h28L16 27z" fill="currentColor"/></symbol>
+  <symbol id="gear" viewBox="0 0 32 32"><path id="cog" fill="currentColor" d="M13 1h6l1 5-8 1zM13 31h6l1-5-8-1z"/><use href="#cog" transform="rotate(45 16 16)"/><use href="#cog" transform="rotate(90 16 16)"/><use href="#cog" transform="rotate(135 16 16)"/><circle cx="16" cy="16" r="9" stroke="currentColor" stroke-width="6" fill="none"/></symbol>
+  <symbol id="repeat" viewBox="0 0 30 30"><path d="M6 10a10 10 0 1 1 0 10M5 4v7h7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="cup" viewBox="0 0 38 32"><path d="M4 12h25q0 15-12 15T4 12M29 14q10-3 5 5l-7 3M2 29q14 3 29 0M12 9q-3-3 0-7m6 7q-3-3 0-7m6 7q-3-3 0-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</defs>
+</svg>
+<main id="game" data-phase="title">
+  <div class="stage">
+    <div class="room" aria-hidden="true"></div>
+    <img class="character" id="detective" data-pose="encourage" alt="探偵さん" src="art/detective-encourage.webp">
+    <img class="character" id="librarian" data-pose="talk" alt="司書さん" src="art/librarian-talk.webp">
+    <div class="counter" aria-hidden="true"></div>
+    <button id="bubble" type="button">
+      <span id="name"></span><span id="speech" aria-live="polite"></span>
+      <svg aria-hidden="true"><use href="#repeat"/></svg>
+    </button>
+  </div>
+  <header>
+    <img class="crest" src="art/crest.svg" alt="">
+    <div>知識解放局<small>きょうのお仕事クイズ</small></div>
+    <div id="progress"></div>
+  </header>
+  <section id="paper" tabindex="-1" aria-label="勉強会"><div id="page">支度をしています…</div></section>
+  <div class="flourish endmark" aria-hidden="true"><i></i></div>
+  <nav class="game-tools" aria-label="ゲーム操作">
+    <button id="about" aria-label="遊び方" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#book"/></svg></button>
+    <span id="hint" hidden></span>
+    <button id="log" aria-label="会話ログ" aria-haspopup="dialog" hidden><svg aria-hidden="true"><use href="#log-icon"/></svg></button>
+    <button id="menu" aria-label="メニュー" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#gear"/></svg></button>
+  </nav>
+  <footer aria-label="クレジットとプライバシー">
+    <a href="https://yawatosho.hateblo.jp/" target="_blank" rel="noopener">やわらか図書館学</a>
+    <span aria-hidden="true">◆</span>
+    <a href="https://yawatosho.github.io/" target="_blank" rel="noopener" lang="en">YAWATOSHO GAMES</a>
+    <span aria-hidden="true">◆</span>
+    <button id="privacyOpen" type="button" aria-haspopup="dialog" aria-controls="privacy">プライバシー</button>
+  </footer>
+</main>
+<dialog aria-labelledby="modalTitle">
+  <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
+  <h2 id="modalTitle"></h2>
+  <div id="modalBody"></div>
+</dialog>
+<dialog id="journal" aria-labelledby="journal-title">
+  <form method="dialog"><button class="close" aria-label="タイトルに戻る">×</button></form>
+  <h2 id="journal-title">問題手帳</h2>
+  <div class="journal-total">
+    <progress aria-label="開放済みの問題"></progress>
+    <span id="journal-count"></span>
+  </div>
+  <div class="journal-filters">
+    <select id="genre" aria-label="ジャンル"></select>
+    <label><input type="checkbox" id="seen-only">開放済みのみ</label>
+  </div>
+  <div id="entries" tabindex="0" role="region" aria-label="ジャンル別の問題一覧"></div>
+  <button id="celebrate" hidden>特別な会話「三人の手帳」</button>
+  <button id="journal-back">タイトルに戻る</button>
+</dialog>
+<dialog id="memories" aria-labelledby="memories-title">
+  <form method="dialog"><button class="close" aria-label="タイトルに戻る">×</button></form>
+  <h2 id="memories-title">思い出手帳</h2>
+  <div class="journal-total">
+    <progress aria-label="出会った場面"></progress>
+    <span id="memory-count"></span>
+  </div>
+  <div class="journal-filters">
+    <label><input type="checkbox" id="memories-only">開放済みのみ</label>
+    <label><input type="checkbox" id="favorites-only">お気に入りのみ</label>
+  </div>
+  <div id="memory-list" tabindex="0" role="region" aria-label="エピソード一覧"></div>
+  <button id="memories-back">タイトルに戻る</button>
+</dialog>
+<dialog id="privacy" aria-labelledby="privacy-title">
+  <form method="dialog">
+    <button class="close" aria-label="閉じる">×</button>
+    <h2 id="privacy-title">プライバシー</h2>
+    <h3>このブラウザに保存するもの</h3>
+    <p>問題手帳の問題番号と復習対象の番号、思い出手帳のエピソード番号と場面、お気に入り、文字サイズ、操作案内の表示状況、BGMの種類、音量、音声のオン・オフを保存します。</p>
+    <p>ゲームは回答や得点を外部に送信しません。</p>
+    <h3>記録を消すには</h3>
+    <p>ブラウザでこのサイトのデータを削除すると、問題手帳、思い出手帳、音声設定もリセットされます。</p>
+    <!-- ga4:start -->
+    <h3>アクセス解析</h3>
+    <p>公開版では利用状況を把握するため、Google アナリティクス 4 を使用しています。Cookie などを通じて、ページの閲覧情報などが Google に送信されます。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google によるデータの利用について</a>をご覧ください。</p>
+    <!-- ga4:end -->
+    <h3>外部リンク</h3>
+    <p>外部サイトは新しいタブで開きます。個人情報の取り扱いは各サイトの方針をご確認ください。</p>
+    <button class="link">閉じる</button>
+  </form>
+</dialog>
+</body>
+</html>
