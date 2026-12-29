@@ -205,6 +205,7 @@ function nextLine() {
   ], 160);
   if (lines.length) {
     currentLine = lines.shift();
+    bubble.hidden = false;
     transcript.push(currentLine);
   }
   deliver();
@@ -548,7 +549,21 @@ function render(initial = false, resume = false) {
         const offset = logoTop - mark.getBoundingClientRect().top;
         accent(mark, [{translate: '0 ' + offset + 'px'}, {translate: '0 0'}], 580);
       }
-      converse([line('librarian', 'start'), line('detective', 'start')]);
+      const greetings = [line('librarian', 'start'), line('detective', 'start')];
+      const fade = $('.tea-cover').getAnimations?.().find(a => a.animationName === 'tea-dissolve');
+      if (fade) {
+        // Prepare the portraits behind the cover. Queue speech only once it has disappeared.
+        const opening = session;
+        showPair(portraitsFor(greetings[0], false));
+        const greet = () => {
+          if (session !== opening || session.phase !== 'intro') return;
+          lines = greetings;
+          advanceLine();
+        };
+        fade.finished.then(greet, greet);
+      } else {
+        converse(greetings);
+      }
     } else {
       page.innerHTML = logo +
         (bank.length
@@ -782,6 +797,7 @@ $('#privacyOpen').onclick = () => $('#privacy').showModal();
 // Check the target before a button can replace the scene or the speech text.
 game.addEventListener('click', (e) => {
   if (e.target.closest('button, a')) return;
+  if (bubble.hidden) return;
   if (session.phase !== 'intro' && (!lines.length || !bubble.closest('.story'))) return;
   nextLine();
 }, true);
