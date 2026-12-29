@@ -163,9 +163,10 @@ function deliver(play = true, first = false) {
   bubble.dataset.person = speaker || 'narrator';
   const label = narration ? text : names[speaker] + '「' + text + '」';
   bubble.disabled = Boolean(reading && !lines.length);
+  const canAdvance = lines.length || session.phase === 'intro';
   bubble.setAttribute('aria-label', bubble.disabled ? label + '　会話のおわり' :
-    label + (lines.length ? '　次へ' : '　もう一度聞く'));
-  bubble.querySelector('svg use').setAttribute('href', lines.length ? '#continue' : '#repeat');
+    label + (canAdvance ? '　次へ' : '　もう一度聞く'));
+  bubble.querySelector('svg use').setAttribute('href', canAdvance ? '#continue' : '#repeat');
   const storyAction = page.querySelector('.story-actions .story-link');
   if (storyAction && !lines.length) {
     storyAction.className = 'primary';
@@ -183,7 +184,7 @@ function deliver(play = true, first = false) {
   // A manuscript line waits for a tap. Only the recorded greetings play and advance.
   if (!currentLine.filename || !play) return;
   const advance = (delay) => {
-    if (lines.length) timer = setTimeout(advanceLine, delay);
+    if (canAdvance) timer = setTimeout(advanceLine, delay);
     else if (session.phase === 'question') timer = setTimeout(() => showPair(waiting), delay);
   };
   const start = performance.now();
@@ -194,6 +195,11 @@ function deliver(play = true, first = false) {
   if (!voiced) advance(readTime);
 }
 function nextLine() {
+  if (session.phase === 'intro' && !lines.length) {
+    session.start(bank, ...questionHistory());
+    lockUntil = performance.now() + 330;
+    return render();
+  }
   if (lines.length) accent(bubble.querySelector('svg'), [
     {transform: 'translateY(0)'}, {transform: 'translateY(2px)'}, {transform: 'translateY(0)'},
   ], 160);
@@ -528,27 +534,33 @@ function render(initial = false, resume = false) {
     : '';
   if (phase === 'celebration') {
     showCelebration();
-  } else if (phase === 'title') {
+  } else if (phase === 'title' || phase === 'intro') {
     transcript.length = 0;
-    page.innerHTML =
+    const logo =
       '<div class="titlemark"><h1>きょうもふたりと公開日和。</h1>' +
-      '<p>ふたりと学ぶ、機関リポジトリ。</p></div>' +
-      (bank.length
-        ? action('start', icon('book') + '勉強会をはじめる') +
-          journals()
-        : '<p class="notice">' + (error || '承認済みの問題がないため、出題できません。') + '</p>') +
-      '<a class="comic-link" href="https://yawatosho.github.io/librarian_and_detective/koukaibiyori/index.html" ' +
-      'target="_blank" rel="noopener" aria-label="漫画『きょうもふたりは公開日和』のサイトを新しいタブで開く">' +
-      '漫画「きょうもふたりは公開日和」</a>';
-    bubble.classList.remove('started');
-    for (const book of updatedBooks) {
-      const glyph = page.querySelector('.' + book + '-button svg');
-      accent(glyph, [
-        {filter: 'none'}, {filter: 'brightness(1.35) drop-shadow(0 0 4px #edb33f)'}, {filter: 'none'},
-      ], 850);
+      '<p>ふたりと学ぶ、機関リポジトリ。</p></div>';
+    if (phase === 'intro') {
+      page.innerHTML = logo;
+      converse([line('librarian', 'start'), line('detective', 'start')]);
+    } else {
+      page.innerHTML = logo +
+        (bank.length
+          ? action('start', icon('book') + '勉強会をはじめる') +
+            journals()
+          : '<p class="notice">' + (error || '承認済みの問題がないため、出題できません。') + '</p>') +
+        '<a class="comic-link" href="https://yawatosho.github.io/librarian_and_detective/koukaibiyori/index.html" ' +
+        'target="_blank" rel="noopener" aria-label="漫画『きょうもふたりは公開日和』のサイトを新しいタブで開く">' +
+        '漫画「きょうもふたりは公開日和」</a>';
+      converse([]);
+      conversationTools(false);
+      for (const book of updatedBooks) {
+        const glyph = page.querySelector('.' + book + '-button svg');
+        accent(glyph, [
+          {filter: 'none'}, {filter: 'brightness(1.35) drop-shadow(0 0 4px #edb33f)'}, {filter: 'none'},
+        ], 850);
+      }
+      updatedBooks.clear();
     }
-    updatedBooks.clear();
-    converse([line('librarian', 'start'), line('detective', 'start')], false);
   } else if (phase === 'question') {
     page.innerHTML = question(q, n);
     const fresh = !questionHistory()[0].has(q.id);
@@ -613,7 +625,8 @@ page.addEventListener('click', (e) => {
     currentStory = chooseStory(stories, currentStory);
     firstSpeaker = session.phase === 'tea' ? 1 - firstSpeaker : 0;
     transcript.length = 0;
-    session.start(bank, ...questionHistory());
+    if (session.phase === 'title') session.phase = 'intro';
+    else session.start(bank, ...questionHistory());
   } else if (id === 'title') return returnHome();
   else if (id === 'next') {
     if (justCompleted && session.phase === 'feedback') {
@@ -683,7 +696,7 @@ function modal(type) {
       '<p>知識解放局へようこそ。司書さん、探偵さんと一緒に、今日も小さな勉強会を開きましょう。</p>' +
       '<ol aria-label="勉強会の流れ">' + flow.map(step => '<li>' + step + '</li>').join('') + '</ol>' +
       topic('book', '問題に答える',
-        '<p>「勉強会をはじめる」を押したら、○×か三択で答えを選びます。時間制限はありません。</p>' +
+        '<p>「勉強会をはじめる」を押すと、ふたりの挨拶のあとに第1問が始まります。○×か三択で答えを選びましょう。時間制限はありません。</p>' +
         '<p>解説を読み終えたら「次の問題へ」。初めての問題を優先しながら、復習も交えて出題します。</p>', true) +
       topic('cup', 'ふたりとおしゃべり',
         '<p>吹き出しをタップすると、次のセリフに進みます。一休みとお茶の時間は、背景をタップしても進めます。</p>' +
@@ -751,7 +764,7 @@ dialog.addEventListener('click', (e) => {
     audio.cue();
     btn.setAttribute('aria-checked', audio.settings[key]);
     btn.querySelector('span').textContent = audio.settings[key] ? 'ON' : 'OFF';
-  } else if (id === 'confirm' && ['question', 'feedback', 'break'].includes(session.phase)) modal('quit');
+  } else if (id === 'confirm' && ['intro', 'question', 'feedback', 'break'].includes(session.phase)) modal('quit');
   else if (id) {
     dialog.close();
     if (['quit', 'confirm'].includes(id)) returnHome();
@@ -761,20 +774,11 @@ for (const key of ['about', 'menu', 'log']) $('#' + key).onclick = () => modal(k
 $('#privacyOpen').onclick = () => $('#privacy').showModal();
 // Check the target before a button can replace the scene or the speech text.
 game.addEventListener('click', (e) => {
-  if (!lines.length || !bubble.closest('.story') || e.target.closest('button, a')) return;
+  if (e.target.closest('button, a')) return;
+  if (session.phase !== 'intro' && (!lines.length || !bubble.closest('.story'))) return;
   nextLine();
 }, true);
-bubble.onclick = () => {
-  if (
-    !memory &&
-    session.phase === 'title' &&
-    currentLine.speaker === 'librarian' &&
-    !bubble.classList.contains('started')
-  ) {
-    bubble.classList.add('started');
-    deliver();
-  } else nextLine();
-};
+bubble.onclick = nextLine;
 document.addEventListener(
   'click',
   (e) => {

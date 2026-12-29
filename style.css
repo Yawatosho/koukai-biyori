@@ -1898,3 +1898,26 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
 .guide strong { color: var(--deep); }
 .large .guide summary { font-size: 18px; }
 .large .guide ol { font-size: 16px; flex-wrap: wrap; }
+
+/* Keep the lettering on the left of the share card outside the frame. */
+.tea-cover, #game[data-phase="title"] .stage > :not(.tea-cover) { display: none; }
+#game[data-phase="title"] .tea-cover {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background: #61432d;
+  overflow: hidden;
+}
+.tea-cover img {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-69.5%);
+  top: 6.2cqw;
+  width: auto;
+  max-width: none;
+  height: max(87cqw, calc(100% - 6.2cqw));
+}
+#game[data-phase="intro"] {
+  --stage: 48%;
+  cursor: pointer;
+}
