@@ -67,9 +67,8 @@ function mix() {
   if (speech) adjust(voiceSource && voiceGain, level('voice') / 100, speech);
 }
 
-export function unlock() {
-  if (!active) {
-    active = true;
+function prepareAudio() {
+  if (!context) {
     try {
       context = new AudioContext();
       effectsGain = output(audible('se') ? level('se') / 100 : 0);
@@ -81,6 +80,11 @@ export function unlock() {
     mix();
   }
   if (context?.state === 'suspended') context.resume().catch(() => {});
+}
+
+export function unlock() {
+  active = true;
+  prepareAudio();
   if (audible('bgm') && music.paused) music.play().catch(() => {});
 }
 
@@ -217,10 +221,34 @@ function makeCue(kind) {
 }
 
 let lastCue = -1;
+// A short sweep of glass chimes for the episode title. The individual
+// strikes overlap and decay into one shimmer, independent of BGM playback.
+function titleChimes() {
+  const rate = context.sampleRate;
+  const buffer = context.createBuffer(1, Math.ceil(rate * 1.48), rate);
+  const samples = buffer.getChannelData(0);
+  for (const [delay, hz, level] of [[0, 907, .062], [.073, 1481, .032],
+    [.144, 1228, .043], [.229, 1910, .025], [.337, 1818, .04]]) {
+    const start = Math.round(rate * delay);
+    for (let i = start; i < samples.length; i++) {
+      const t = (i - start) / rate;
+      const phase = 2 * Math.PI * hz * t;
+      const envelope = level * Math.min(1, t / .006, (samples.length - i) / (rate * .06));
+      samples[i] += envelope * (Math.sin(phase) * Math.exp(-5.4 * t) +
+        .26 * Math.sin(2.64 * phase) * Math.exp(-13 * t));
+    }
+  }
+  return buffer;
+}
+
 export function cue(kind = 'wood', speed = 1) {
-  if (!effectsGain || !audible('se') || context.currentTime - lastCue < .06) return;
+  if (!audible('se')) return;
+  // A memory can be read before starting a quiz. Only play its title sound.
+  if (kind === 'story') prepareAudio();
+  else if (!active || !effectsGain || context.currentTime - lastCue < .06) return;
+  if (!effectsGain) return;
   lastCue = context.currentTime;
-  if (!cues.has(kind)) cues.set(kind, makeCue(kind));
+  if (!cues.has(kind)) cues.set(kind, kind === 'story' ? titleChimes() : makeCue(kind));
   const source = context.createBufferSource();
   source.buffer = cues.get(kind);
   source.playbackRate.value = speed;

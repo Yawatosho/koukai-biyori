@@ -3,7 +3,7 @@ import { encounter, notebook, remember, memories, chooseStory, seenScene,
 import { poses, portraitsFor, waiting } from './portraits.js?v=2';
 import { media, loadData } from './resources.js';
 import { Session, SESSION_SIZE, QUESTIONS_PER_HALF, choice, presenter, shuffle } from './game.js?v=7';
-import * as audio from './audio.js?v=13';
+import * as audio from './audio.js?v=14';
 
 const $ = (s) => document.querySelector(s);
 const game = $('#game'),
@@ -194,10 +194,12 @@ function speakLine() {
   const start = performance.now();
   const readTime = Math.max(2050, currentLine.text.length * 135);
   const closingGreeting = session.phase === 'intro' && !lines.length;
+  const beforeTitle = isLastGreeting();
+  const pause = closingGreeting ? 750 : beforeTitle ? 500 : 360;
   const voiced = audio.say(currentLine, () =>
-    advance(Math.max(closingGreeting ? 750 : 360, readTime - (performance.now() - start))),
+    advance(Math.max(pause, readTime - (performance.now() - start))),
   );
-  if (!voiced) advance(readTime + (closingGreeting ? 400 : 0));
+  if (!voiced) advance(readTime + (closingGreeting ? 400 : beforeTitle ? 500 : 0));
 }
 // Fade just the dialogue and paper, keeping the office in place.
 async function changeScene(advance, pause = 0) {
@@ -234,6 +236,13 @@ function fadeScene(entering, delay = 0) {
 function nextLine() {
   if (game.classList.contains('scene-transition')) return;
   if (session.phase === 'intro' && !lines.length) return changeScene(() => session.start(bank, ...questionHistory()));
+  if (isLastGreeting()) return revealStoryTitle();
+  const title = page.querySelector('.story-heading.revealing');
+  if (title) {
+    title.classList.remove('revealing');
+    $('.story').classList.remove('quiet');
+    accent(bubble, [{opacity: 0}, {opacity: 1}], 300);
+  }
   if (lines.length) accent(bubble.querySelector('svg'), [
     {transform: 'translateY(0)'}, {transform: 'translateY(2px)'}, {transform: 'translateY(0)'},
   ], 160);
@@ -519,6 +528,24 @@ $('#celebrate').onclick = () => {
   celebration = 'journal';
   render();
 };
+function isLastGreeting() {
+  return currentLine?.speaker === 'detective' &&
+    ['break', 'tea'].includes(currentLine.scene) &&
+    page.querySelector('.story-heading.waiting') !== null;
+}
+
+function revealStoryTitle() {
+  silence();
+  const heading = $('.story-heading');
+  heading.classList.remove('waiting');
+  audio.cue('story');
+  if (reducedMotion.matches) return nextLine();
+  heading.classList.add('revealing');
+  $('.story').classList.add('quiet');
+  bubble.setAttribute('aria-label', 'お話を始める');
+  timer = setTimeout(advanceLine, 1600);
+}
+
 function showStory(story, phase) {
   const actions = memory ? action('back-to-memories', '思い出手帳に戻る')
     : '<div class="story-actions">' + (phase === 'break'
@@ -526,11 +553,16 @@ function showStory(story, phase) {
       : action('start', icon('repeat') + 'もう一度', 'link story-link') +
         action('title', 'タイトルへ', 'link')) + '</div>';
   page.innerHTML =
-    '<div class="story"></div><div class="story-heading"><p>' + sceneNames[phase] + '</p>' +
-    heading(escape(story.title)) + '</div>' + actions;
+    '<div class="story"></div><div class="story-heading waiting" aria-live="polite"><p>' +
+    sceneNames[phase] + '</p>' + heading(escape(story.title)) +
+    '<span class="motes" aria-hidden="true">' + '<i></i>'.repeat(6) + '</span></div>' + actions;
   $('.story').append(bubble);
   if (memory) {
-    converse(story[phase]);
+    converse([]);
+    lines = story[phase].slice();
+    showPair(lines[0].portraits);
+    conversationTools(false);
+    revealStoryTitle();
     return;
   }
   const exit = page.querySelector('.story-link');
@@ -760,7 +792,7 @@ function modal(type) {
         '<p>「勉強会をはじめる」を押すと、ふたりの挨拶のあとに第1問が始まります。○×か三択で答えを選びましょう。時間制限はありません。</p>' +
         '<p>解説を読み終えたら「次の問題へ」。初めての問題を優先しながら、復習も交えて出題します。</p>', true) +
       topic('cup', 'ふたりとおしゃべり',
-        '<p>吹き出しをタップすると、次のセリフに進みます。一休みとお茶の時間は、背景をタップしても進めます。</p>' +
+        '<p>吹き出しをタップすると、次のセリフに進みます。一休みとお茶の時間は、背景をタップしても進めます。</p><p>ふたりの挨拶が終わると、お話の題名が現れます。題名が出ている間にタップすると、すぐにお話を始められます。</p>' +
         '<p>金の印は初めてのお話、吹き出しの小枝はお話の終わり。画面下中央の吹き出しから会話ログを開けます。</p>') +
       topic('journal-icon', '手帳を読み返す',
         '<p>タイトル画面から、ふたつの手帳を開けます。</p>' +
@@ -836,6 +868,7 @@ $('#privacyOpen').onclick = () => $('#privacy').showModal();
 // Check the target before a button can replace the scene or the speech text.
 game.addEventListener('click', (e) => {
   if (e.target.closest('button, a')) return;
+  if (page.querySelector('.story-heading.revealing')) return nextLine();
   if (bubble.hidden) return;
   if (session.phase !== 'intro' && (!lines.length || !bubble.closest('.story'))) return;
   nextLine();
@@ -847,7 +880,8 @@ document.addEventListener(
     if (e.target.closest('[data-action="start"], .option, .stage #bubble')) audio.unlock();
     const target = e.target.closest('button:enabled, summary');
     if (!target || target === bubble || target.matches('[data-key], [data-favorite], .option')) return;
-    if (target.matches('summary, [data-scene], #celebrate, [data-action^="back-to-"], [data-action="memory-tea"]')) {
+    if (target.matches('[data-scene], [data-action="memory-tea"]')) return;
+    if (target.matches('summary, #celebrate, [data-action^="back-to-"]')) {
       audio.cue('paper', target.matches('details[open] summary') ? .85 : 1);
     } else if (!target.closest('#journal, #memories') &&
                !target.matches('[data-action="next"], [data-action="start"], [data-action="title"], .journals button')) {
@@ -861,6 +895,12 @@ for (const book of [journal, album]) {
 }
 document.addEventListener('keydown', (e) => {
   if (e.repeat && [' ', 'Enter'].includes(e.key)) e.preventDefault();
+  if ([' ', 'Enter'].includes(e.key) && e.target === $('#paper') &&
+      page.querySelector('.story-heading.revealing')) {
+    e.preventDefault();
+    nextLine();
+    return;
+  }
   if (e.key === 'Escape' && !$('dialog[open]')) {
     e.preventDefault();
     if (celebration === 'journal') backToJournal();

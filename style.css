@@ -108,6 +108,7 @@ summary:active,
 
   position: relative;
   overflow: hidden;
+  overflow: clip;
   container-type: size;
   isolation: isolate;
   background:
@@ -1953,5 +1954,82 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
   }
   @container (min-aspect-ratio: 1/2) {
     #game[data-phase="intro"] .stage { transition: height .54s ease-in-out; }
+  }
+}
+
+/* Keep the title's space during the greeting so the action links stay still. */
+.story-heading { position: relative; }
+.story-heading.waiting :is(h2, .flourish) { visibility: hidden; }
+.story-heading.waiting p {
+  font-size: 1em;
+  translate: 0 .8em;
+}
+.story-heading .flourish::before,
+.story-heading .flourish::after {
+  height: 4cqw;
+  background: url(art/leaf-rule.svg) center / contain no-repeat;
+}
+.story-heading .flourish { margin-block: 0; }
+.motes { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  #game:has(.revealing) { cursor: pointer; touch-action: manipulation; }
+  .story.quiet { min-height: calc(29cqw + var(--name-space)); }
+  .story.quiet #bubble {
+    opacity: 0;
+    transition: opacity .22s ease-out;
+  }
+  #page > .story-heading {
+    transition: translate .3s ease-in-out;
+  }
+  #page > .story-heading.revealing {
+    animation: none;
+    translate: 0 -14cqw;
+    transition-duration: .56s;
+  }
+  .story-heading h2 { transition: scale .3s ease-out, letter-spacing .3s ease-out; }
+  .story-heading.revealing h2 {
+    animation: story-ink .8s ease-out both;
+    letter-spacing: .075em;
+    scale: 1.13;
+  }
+  .story-heading.revealing .flourish {
+    animation: open-leaves .73s .07s ease-out both;
+  }
+  .story-heading.revealing .motes {
+    display: block;
+    position: absolute;
+    inset: -6cqw 0 -4cqw;
+    pointer-events: none;
+    background: radial-gradient(ellipse, #f9d17833, transparent 68%);
+    z-index: -1;
+  }
+  .motes i {
+    position: absolute;
+    left: 3%;
+    top: 44%;
+    width: 2.25cqw;
+    height: 3.3cqw;
+    background: linear-gradient(#e2aa44, #f3c76a 48%, #ae7324);
+    clip-path: polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);
+    animation: drift 1.08s ease-in-out both;
+  }
+  .motes i:nth-child(2) { left: 24%; top: 23%; scale: .68; animation-delay: .26s; }
+  .motes i:nth-child(3) { left: 75%; top: 26%; scale: .84; animation-delay: .13s; }
+  .motes i:nth-child(4) { left: 94%; top: 48%; animation-delay: .35s; }
+  .motes i:nth-child(5) { left: 19%; top: 73%; scale: .6; animation-delay: .49s; }
+  .motes i:nth-child(6) { left: 80%; top: 76%; scale: .6; animation-delay: .4s; }
+  @keyframes story-ink {
+    from { opacity: 0; translate: 0 .32em; }
+    55% { text-shadow: 0 0 .5em #e9b75899; }
+    to { opacity: 1; translate: 0 0; }
+  }
+  @keyframes open-leaves {
+    from { opacity: 0; clip-path: inset(0 50%); }
+    to { opacity: 1; clip-path: inset(0); }
+  }
+  @keyframes drift {
+    from { opacity: 0; transform: translateY(3cqw) scale(.4); }
+    40% { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: translateY(-6cqw) scale(.45); }
   }
 }
