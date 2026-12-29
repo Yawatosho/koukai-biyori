@@ -712,6 +712,27 @@ function updateOverflow() {
 page.addEventListener('scroll', updateOverflow, true);
 page.addEventListener('toggle', updateOverflow, true);
 new ResizeObserver(updateOverflow).observe(page);
+async function fadeHome() {
+  if (reducedMotion.matches || !game.animate) return returnHome();
+  silence();
+  const veil = document.createElement('div');
+  veil.style.cssText = 'position:absolute;inset:0;background:#fff6e4;z-index:30';
+  game.append(veil);
+  game.inert = true;
+  try {
+    await veil.animate({ opacity: [0, 1] }, {
+      duration: 290, easing: 'ease-in-out', fill: 'forwards',
+    }).finished.catch(() => {});
+    returnHome();
+    await veil.animate({ opacity: [1, 0] }, {
+      duration: 440, easing: 'ease-in-out', fill: 'forwards',
+    }).finished.catch(() => {});
+  } finally {
+    veil.remove();
+    game.inert = false;
+    $('#paper').focus({ preventScroll: true });
+  }
+}
 function returnHome() {
   game.classList.remove('scene-transition');
   memory = null;
@@ -747,7 +768,7 @@ page.addEventListener('click', (e) => {
     transcript.length = 0;
     if (session.phase === 'title') session.phase = 'intro';
     else session.start(bank, ...questionHistory());
-  } else if (id === 'title') return returnHome();
+  } else if (id === 'title') return fadeHome();
   else if (id === 'next') {
     if (justCompleted && session.phase === 'feedback') {
       justCompleted = false;
