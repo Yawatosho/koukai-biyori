@@ -2033,3 +2033,58 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
     to { opacity: 0; transform: translateY(-6cqw) scale(.45); }
   }
 }
+
+/* Trailer wipe. Only the game is captured, leaving the outer background still. */
+.wipe-edge { display: none; }
+:root[data-wipe] {
+  --turn: 260ms cubic-bezier(.33333, 0, .66667, 1) both;
+}
+:root[data-wipe="resume"] { --turn: 430ms cubic-bezier(.33333, 0, .66667, 1) both; }
+:root[data-wipe] #page > * { animation: none; }
+@supports (view-transition-name: quiz) {
+  :root[data-wipe] #game { view-transition-name: quiz; }
+  :root[data-wipe] #game[data-phase="question"] .wipe-edge {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+    view-transition-name: quiz-edge;
+  }
+  :root[data-wipe="resume"] .gold-rule,
+  :root[data-wipe="question"] .page-rim { display: none; }
+  :root[data-wipe]::view-transition-group(*) { animation: none; }
+  :root[data-wipe]::view-transition-old(*),
+  :root[data-wipe]::view-transition-new(*) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+  :root[data-wipe]::view-transition-group(quiz-edge) {
+    overflow: clip;
+    z-index: 1;
+  }
+  :root[data-wipe]::view-transition-new(quiz) { animation: reveal-sheet var(--turn); }
+  :root[data-wipe]::view-transition-new(quiz-edge) { animation: gold-rule var(--turn); }
+  :root[data-wipe="resume"]::view-transition-new(quiz) { animation-name: reveal-bend; }
+  :root[data-wipe="resume"]::view-transition-new(quiz-edge) { animation-name: turn-rim; }
+}
+@keyframes reveal-sheet {
+  from { clip-path: inset(0 0 0 100%); }
+  to { clip-path: inset(0); }
+}
+@keyframes gold-rule {
+  from { transform: translateX(50%); }
+  to { transform: translateX(-50%); }
+}
+/* At the end of the break the green ribbon follows the trailer's quadratic curve.
+   Keep the join inside the ribbon, slightly behind its gold leading edge. */
+@keyframes turn-rim {
+  from { transform: translateX(80.56%); }
+  to { transform: translateX(-81.48%); }
+}
+@keyframes reveal-bend {
+  from { clip-path: polygon(100% 0, 146.48% -0.10%, 138.16% 9.35%, 131.35% 18.94%, 126.05% 28.65%, 122.26% 38.48%, 119.98% 48.44%, 119.20% 58.52%, 119.94% 68.73%, 122.19% 79.06%, 125.94% 89.52%, 131.20% 100.10%, 100% 100%); }
+  to { clip-path: polygon(100% 0, -15.56% -0.10%, -23.87% 9.35%, -30.69% 18.94%, -35.99% 28.65%, -39.78% 38.48%, -42.06% 48.44%, -42.83% 58.52%, -42.10% 68.73%, -39.85% 79.06%, -36.10% 89.52%, -30.83% 100.10%, 100% 100%); }
+}

@@ -221,6 +221,36 @@ async function changeScene(advance, pause = 0) {
     if (currentLine?.filename) speakLine();
   }
 }
+// The trailer reveals the new sheet from the right, with a curved edge on scene changes.
+async function wipeToQuestion(resume) {
+  const run = session;
+  const root = document.documentElement;
+  silence();
+  game.classList.add('scene-transition');
+  const replace = () => {
+    if (session !== run) return;
+    session.next();
+    lockUntil = performance.now() + 330;
+    render(false, resume);
+  };
+  try {
+    if (document.startViewTransition) {
+      root.dataset.wipe = resume ? 'resume' : 'question';
+      await document.startViewTransition(replace).finished;
+    } else {
+      replace();
+      await page.animate({clipPath: ['inset(0 0 0 100%)', 'inset(0)']},
+        {duration: 260, easing: 'ease-in-out'}).finished.catch(() => {});
+    }
+  } finally {
+    delete root.dataset.wipe;
+    if (session === run) {
+      game.classList.remove('scene-transition');
+      if (currentLine?.filename) speakLine();
+    }
+  }
+}
+
 function fadeScene(entering, delay = 0) {
   const elements = [page, $('#progress'), $('#detective'), $('#librarian')];
   // During a story the speech bubble already fades with the paper.
@@ -727,6 +757,8 @@ page.addEventListener('click', (e) => {
           (session.phase === 'feedback' && session.pause && !session.last)) {
         return changeScene(() => session.next(), 420);
       }
+      if ((resume || (session.phase === 'feedback' && !session.last)) &&
+          !reducedMotion.matches && page.animate) return wipeToQuestion(resume);
       session.next();
     }
   } else {
