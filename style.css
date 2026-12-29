@@ -250,7 +250,8 @@ header small {
   box-shadow: 0 0 4px #f3c375;
 }
 .game-tools {
-  bottom: var(--credits-height);
+  bottom: 0;
+  translate: 0 calc(-1 * var(--credits-height));
   justify-content: space-between;
   height: var(--tools-height);
   padding: 1.9% 1.5% 0;
@@ -1578,6 +1579,10 @@ dialog .link {
   line-height: 1.6;
   color: #664c2c;
 }
+#entries > section {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto var(--estimate);
+}
 #entries h3 {
   position: sticky;
   top: 0;
@@ -1950,10 +1955,20 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
   }
   #game[data-phase="intro"] .titlemark { animation: none; }
   #game[data-phase="intro"] .game-tools {
-    transition: bottom .48s ease-in-out;
+    transition: translate .48s ease-in-out;
   }
   @container (min-aspect-ratio: 1/2) {
-    #game[data-phase="intro"] .stage { transition: height .54s ease-in-out; }
+    /* Reveal the extra strip under the cover without resizing the stage each frame. */
+    #game[data-phase="intro"] .stage { animation: uncover-stage .54s ease-in-out; }
+    #game[data-phase="intro"] .stage::after { animation: lower-rule .54s ease-in-out; }
+  }
+  @keyframes uncover-stage {
+    from { clip-path: inset(0 0 3.5cqh); }
+    to { clip-path: inset(0); }
+  }
+  @keyframes lower-rule {
+    from { translate: 0 -3.5cqh; }
+    to { translate: 0 0; }
   }
 }
 

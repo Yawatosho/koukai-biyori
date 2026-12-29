@@ -1971,7 +1971,7 @@
       "scene": "start",
       "expression": "talk",
       "text": "お疲れさまです。今日も一緒に勉強しましょうか。",
-      "filename": "librarian_start_01.wav"
+      "filename": "librarian_start_01.mp3"
     },
     {
       "id": "librarian_question_01",
@@ -1979,7 +1979,7 @@
       "scene": "question",
       "expression": "explain",
       "text": "こちらはいかがでしょうか？",
-      "filename": "librarian_question_01.wav"
+      "filename": "librarian_question_01.mp3"
     },
     {
       "id": "librarian_question_02",
@@ -1987,7 +1987,7 @@
       "scene": "question",
       "expression": "explain",
       "text": "一緒に考えてみましょう。",
-      "filename": "librarian_question_02.wav"
+      "filename": "librarian_question_02.mp3"
     },
     {
       "id": "librarian_question_03",
@@ -1995,7 +1995,7 @@
       "scene": "question",
       "expression": "explain",
       "text": "次はこちらですね。",
-      "filename": "librarian_question_03.wav"
+      "filename": "librarian_question_03.mp3"
     },
     {
       "id": "librarian_correct_01",
@@ -2003,7 +2003,7 @@
       "scene": "correct",
       "expression": "correct",
       "text": "大正解です！",
-      "filename": "librarian_correct_01.wav"
+      "filename": "librarian_correct_01.mp3"
     },
     {
       "id": "librarian_correct_02",
@@ -2011,7 +2011,7 @@
       "scene": "correct",
       "expression": "correct",
       "text": "そのとおりです！",
-      "filename": "librarian_correct_02.wav"
+      "filename": "librarian_correct_02.mp3"
     },
     {
       "id": "librarian_correct_03",
@@ -2019,7 +2019,7 @@
       "scene": "correct",
       "expression": "correct",
       "text": "ふふっ、素晴らしいですね。",
-      "filename": "librarian_correct_03.wav"
+      "filename": "librarian_correct_03.mp3"
     },
     {
       "id": "librarian_incorrect_01",
@@ -2027,7 +2027,7 @@
       "scene": "incorrect",
       "expression": "encourage",
       "text": "一緒に確認してみましょう。",
-      "filename": "librarian_incorrect_01.wav"
+      "filename": "librarian_incorrect_01.mp3"
     },
     {
       "id": "librarian_incorrect_02",
@@ -2035,7 +2035,7 @@
       "scene": "incorrect",
       "expression": "encourage",
       "text": "ここは覚えておきたいですね。",
-      "filename": "librarian_incorrect_02.wav"
+      "filename": "librarian_incorrect_02.mp3"
     },
     {
       "id": "librarian_incorrect_03",
@@ -2043,7 +2043,7 @@
       "scene": "incorrect",
       "expression": "encourage",
       "text": "なるほど、そう思いますよね。",
-      "filename": "librarian_incorrect_03.wav"
+      "filename": "librarian_incorrect_03.mp3"
     },
     {
       "id": "librarian_explain_01",
@@ -2051,7 +2051,7 @@
       "scene": "explain",
       "expression": "explain",
       "text": "ここがポイントです。",
-      "filename": "librarian_explain_01.wav"
+      "filename": "librarian_explain_01.mp3"
     },
     {
       "id": "librarian_explain_02",
@@ -2059,7 +2059,7 @@
       "scene": "explain",
       "expression": "explain",
       "text": "詳しく見てみましょう。",
-      "filename": "librarian_explain_02.wav"
+      "filename": "librarian_explain_02.mp3"
     },
     {
       "id": "librarian_break_01",
@@ -2067,7 +2067,7 @@
       "scene": "break",
       "expression": "talk",
       "text": "少し休憩しましょうか。",
-      "filename": "librarian_break_01.wav"
+      "filename": "librarian_break_01.mp3"
     },
     {
       "id": "librarian_resume_01",
@@ -2075,7 +2075,7 @@
       "scene": "resume",
       "expression": "talk",
       "text": "それでは、続きを始めましょう。",
-      "filename": "librarian_resume_01.wav"
+      "filename": "librarian_resume_01.mp3"
     },
     {
       "id": "librarian_perfect_01",
@@ -2083,7 +2083,7 @@
       "scene": "perfect",
       "expression": "celebrate",
       "text": "全問正解です！ 私も頑張らないと。",
-      "filename": "librarian_perfect_01.wav"
+      "filename": "librarian_perfect_01.mp3"
     },
     {
       "id": "librarian_good_01",
@@ -2091,7 +2091,7 @@
       "scene": "good",
       "expression": "correct",
       "text": "今日もいい勉強になりましたね。",
-      "filename": "librarian_good_01.wav"
+      "filename": "librarian_good_01.mp3"
     },
     {
       "id": "librarian_low_01",
@@ -2099,7 +2099,7 @@
       "scene": "low",
       "expression": "encourage",
       "text": "ふふっ、また一緒に勉強しましょう。",
-      "filename": "librarian_low_01.wav"
+      "filename": "librarian_low_01.mp3"
     },
     {
       "id": "librarian_end_01",
@@ -2107,7 +2107,7 @@
       "scene": "end",
       "expression": "talk",
       "text": "今日もお疲れさまでした。",
-      "filename": "librarian_end_01.wav"
+      "filename": "librarian_end_01.mp3"
     },
     {
       "id": "librarian_tea_01",
@@ -2115,7 +2115,7 @@
       "scene": "tea",
       "expression": "tea",
       "text": "そろそろ、お茶にしましょうか。",
-      "filename": "librarian_tea_01.wav"
+      "filename": "librarian_tea_01.mp3"
     },
     {
       "id": "detective_start_01",
@@ -2123,7 +2123,7 @@
       "scene": "start",
       "expression": "talk",
       "text": "いいね！ 今日はどんな問題が出るかな？",
-      "filename": "detective_start_01.wav"
+      "filename": "detective_start_01.mp3"
     },
     {
       "id": "detective_question_01",
@@ -2131,7 +2131,7 @@
       "scene": "question",
       "expression": "explain",
       "text": "これはどうかな？",
-      "filename": "detective_question_01.wav"
+      "filename": "detective_question_01.mp3"
     },
     {
       "id": "detective_question_02",
@@ -2139,7 +2139,7 @@
       "scene": "question",
       "expression": "explain",
       "text": "ちょっと考えてみようか。",
-      "filename": "detective_question_02.wav"
+      "filename": "detective_question_02.mp3"
     },
     {
       "id": "detective_question_03",
@@ -2147,7 +2147,7 @@
       "scene": "question",
       "expression": "explain",
       "text": "さてさて、次は？",
-      "filename": "detective_question_03.wav"
+      "filename": "detective_question_03.mp3"
     },
     {
       "id": "detective_correct_01",
@@ -2155,7 +2155,7 @@
       "scene": "correct",
       "expression": "correct",
       "text": "やったね！",
-      "filename": "detective_correct_01.wav"
+      "filename": "detective_correct_01.mp3"
     },
     {
       "id": "detective_correct_02",
@@ -2163,7 +2163,7 @@
       "scene": "correct",
       "expression": "correct",
       "text": "お見事！",
-      "filename": "detective_correct_02.wav"
+      "filename": "detective_correct_02.mp3"
     },
     {
       "id": "detective_correct_03",
@@ -2171,7 +2171,7 @@
       "scene": "correct",
       "expression": "correct",
       "text": "さすがだね！",
-      "filename": "detective_correct_03.wav"
+      "filename": "detective_correct_03.mp3"
     },
     {
       "id": "detective_incorrect_01",
@@ -2179,7 +2179,7 @@
       "scene": "incorrect",
       "expression": "encourage",
       "text": "おっと、惜しい！",
-      "filename": "detective_incorrect_01.wav"
+      "filename": "detective_incorrect_01.mp3"
     },
     {
       "id": "detective_incorrect_02",
@@ -2187,7 +2187,7 @@
       "scene": "incorrect",
       "expression": "encourage",
       "text": "なるほど、そうだったんだ。",
-      "filename": "detective_incorrect_02.wav"
+      "filename": "detective_incorrect_02.mp3"
     },
     {
       "id": "detective_incorrect_03",
@@ -2195,7 +2195,7 @@
       "scene": "incorrect",
       "expression": "encourage",
       "text": "ひとつ勉強になったね。",
-      "filename": "detective_incorrect_03.wav"
+      "filename": "detective_incorrect_03.mp3"
     },
     {
       "id": "detective_explain_01",
@@ -2203,7 +2203,7 @@
       "scene": "explain",
       "expression": "explain",
       "text": "ふむふむ、なるほど。",
-      "filename": "detective_explain_01.wav"
+      "filename": "detective_explain_01.mp3"
     },
     {
       "id": "detective_explain_02",
@@ -2211,7 +2211,7 @@
       "scene": "explain",
       "expression": "explain",
       "text": "ここが大事なんだね。",
-      "filename": "detective_explain_02.wav"
+      "filename": "detective_explain_02.mp3"
     },
     {
       "id": "detective_break_01",
@@ -2219,7 +2219,7 @@
       "scene": "break",
       "expression": "talk",
       "text": "いいね！ ひと休みしよう。",
-      "filename": "detective_break_01.wav"
+      "filename": "detective_break_01.mp3"
     },
     {
       "id": "detective_resume_01",
@@ -2227,7 +2227,7 @@
       "scene": "resume",
       "expression": "talk",
       "text": "さあ、続きを始めよう！",
-      "filename": "detective_resume_01.wav"
+      "filename": "detective_resume_01.mp3"
     },
     {
       "id": "detective_perfect_01",
@@ -2235,7 +2235,7 @@
       "scene": "perfect",
       "expression": "celebrate",
       "text": "全問正解！ 頼もしい仲間だね！",
-      "filename": "detective_perfect_01.wav"
+      "filename": "detective_perfect_01.mp3"
     },
     {
       "id": "detective_good_01",
@@ -2243,7 +2243,7 @@
       "scene": "good",
       "expression": "correct",
       "text": "いい調子だったね！",
-      "filename": "detective_good_01.wav"
+      "filename": "detective_good_01.mp3"
     },
     {
       "id": "detective_low_01",
@@ -2251,7 +2251,7 @@
       "scene": "low",
       "expression": "encourage",
       "text": "知らなかったことが分かるって楽しいね！",
-      "filename": "detective_low_01.wav"
+      "filename": "detective_low_01.mp3"
     },
     {
       "id": "detective_end_01",
@@ -2259,7 +2259,7 @@
       "scene": "end",
       "expression": "talk",
       "text": "今日もいい仕事をしたね！",
-      "filename": "detective_end_01.wav"
+      "filename": "detective_end_01.mp3"
     },
     {
       "id": "detective_tea_01",
@@ -2267,7 +2267,7 @@
       "scene": "tea",
       "expression": "tea",
       "text": "賛成！ 今日のお菓子は何かな？",
-      "filename": "detective_tea_01.wav"
+      "filename": "detective_tea_01.mp3"
     }
   ],
   "stories": [

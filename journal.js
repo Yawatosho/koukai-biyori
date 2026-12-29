@@ -1,35 +1,46 @@
 // Keep the two collections separate. Titles and text always come from the current data.
 function historyStore(key) {
   const seen = new Set();
-  let temporary = false;
+  let temporary = false, stored, version = 0;
 
   function read() {
-    if (temporary) return { seen, temporary };
-    try {
-      const ids = JSON.parse(localStorage.getItem(key) || '[]');
-      if (Array.isArray(ids)) {
-        seen.clear();
-        for (const id of ids) if (typeof id === 'string') seen.add(id);
+    if (!temporary) {
+      try {
+        // Still notice a change made in a second tab, without parsing every time.
+        const raw = localStorage.getItem(key) || '[]';
+        if (raw !== stored) {
+          const ids = JSON.parse(raw);
+          if (Array.isArray(ids)) {
+            seen.clear();
+            for (const id of ids) if (typeof id === 'string') seen.add(id);
+          }
+          stored = raw;
+          version++;
+        }
+      } catch {
+        temporary = true;
+        version++;
       }
-    } catch {
-      temporary = true;
     }
-    return { seen, temporary };
+    return { seen, temporary, version };
   }
 
   function set(id, present) {
     read();
-    if (seen.has(id) === present) return;
+    if (seen.has(id) === present) return false;
     if (present) seen.add(id);
     else seen.delete(id);
+    version++;
     try {
-      localStorage.setItem(key, JSON.stringify([...seen]));
+      stored = JSON.stringify([...seen]);
+      localStorage.setItem(key, stored);
       temporary = false;
     } catch {
       temporary = true;
     }
+    return true;
   }
-  return { read, add: id => set(id, true), set };
+  return { read, seen, add: id => set(id, true), set };
 }
 
 const questions = historyStore('koukai-biyori-journal-v1');
@@ -39,8 +50,18 @@ export const favorites = historyStore('koukai-biyori-favorites-v1');
 export const preferences = historyStore('koukai-biyori-display-v1');
 export const questionHistory = () => [questions.read().seen, missed.read().seen];
 export const recordAnswer = (id, correct) => missed.set(id, !correct);
-export const seenScene = (id, phase) => scenes.read().seen.has(id + '-' + phase);
-export const encounter = questions.add;
+export function encounter(id, bank) {
+  const fresh = questions.add(id);
+  const { seen } = questions;
+  // Old saves can include IDs which are no longer in the approved bank.
+  const completed = fresh && seen.size >= bank.length && bank.every(q => seen.has(q.id));
+  return { fresh, completed };
+}
+
+export function unlockedCount(bank) {
+  const { seen } = questions.read();
+  return bank.reduce((n, q) => n + Number(seen.has(q.id)), 0);
+}
 export const remember = (id, phase) => scenes.add(id + '-' + phase);
 
 export function memories(stories) {
@@ -65,8 +86,10 @@ export function chooseStory(stories, previous, random = Math.random) {
   return stories[last < 0 ? Math.floor(random() * stories.length) : (last + 1) % stories.length];
 }
 
+let lastBank, lastVersion, book;
 export function notebook(bank) {
-  const { seen, temporary } = questions.read();
+  const { seen, temporary, version } = questions.read();
+  if (lastBank === bank && lastVersion === version) return book;
   const groups = new Map();
   let count = 0;
   for (const q of bank) {
@@ -79,5 +102,8 @@ export function notebook(bank) {
     }
     group.items.push({ q, unlocked, number: group.items.length + 1 });
   }
-  return { groups: [...groups.values()], count, total: bank.length, temporary };
+  lastBank = bank;
+  lastVersion = version;
+  book = { groups: [...groups.values()], count, total: bank.length, temporary };
+  return book;
 }

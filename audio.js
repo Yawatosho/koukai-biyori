@@ -1,4 +1,4 @@
-import { media } from './resources.js';
+import { media } from './resources.js?v=2';
 const storageKey = 'koukai-biyori-sound-v1';
 export const settings = { bgm: true, voice: true, se: true };
 export let muted = false;
@@ -138,8 +138,7 @@ export function say(line, done) {
   stopVoice();
   if (!active || !audible('voice') || !line) return false;
   const src = media('audio/' + encodeURIComponent(line.filename));
-  const revised = line.id === 'detective_start_01' && !src.startsWith('data:');
-  const track = new Audio(revised ? src + '?v=2' : src);
+  const track = new Audio(src);
   if (voiceGain) {
     try {
       voiceSource = context.createMediaElementSource(track);

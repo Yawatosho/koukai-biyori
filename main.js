@@ -1,10 +1,10 @@
-import { encounter, notebook, remember, memories, chooseStory, seenScene,
-  questionHistory, recordAnswer, preferences, favorites } from './journal.js?v=7';
-import { poses, portraitsFor, waiting } from './portraits.js?v=2';
-import { media, loadData } from './resources.js';
+import { encounter, notebook, remember, memories, chooseStory, unlockedCount,
+  questionHistory, recordAnswer, preferences, favorites } from './journal.js?v=8';
+import { portraitsFor, waiting } from './portraits.js?v=2';
+import { media, loadData } from './resources.js?v=2';
 import { Session, SESSION_SIZE, QUESTIONS_PER_HALF, choice, presenter, shuffle } from './game.js?v=7';
 import { showTap } from './tap.js?v=1';
-import * as audio from './audio.js?v=14';
+import * as audio from './audio.js?v=15';
 
 const $ = (s) => document.querySelector(s);
 const game = $('#game'),
@@ -80,20 +80,30 @@ function line(who, scene) {
 // Decode a pair before switching. A late download cannot override a newer line.
 const images = new Map();
 let revision = 0;
-function prepare(who, pose) {
+function prepare(who, pose, priority = 'auto') {
   const key = who + '-' + pose;
   if (!images.has(key)) {
     const img = new Image();
+    img.fetchPriority = priority;
     img.src = media('art/' + key + '.webp');
     images.set(
       key,
       img.decode().then(
         () => img,
-        () => null,
+        () => { images.delete(key); return null; },
       ),
     );
   }
   return images.get(key);
+}
+// Load just the upcoming poses. The current line can always request its pair directly.
+function warmPair(pair) {
+  for (const [who, pose] of Object.entries(pair)) prepare(who, pose, 'low');
+}
+function warmScenes(who, ...scenes) {
+  for (const v of voices) {
+    if (v.speaker === who && scenes.includes(v.scene)) warmPair(portraitsFor(v));
+  }
 }
 async function showPair(pair) {
   const ticket = ++revision;
@@ -182,6 +192,8 @@ function deliver(play = true, first = false) {
     updateOverflow();
   }
   showPair(currentLine.portraits || portraitsFor(currentLine, lines.length === 0));
+  const next = lines[0];
+  if (next) warmPair(next.portraits || portraitsFor(next, lines.length === 1));
   // A manuscript line waits for a tap. Only the recorded greetings play and advance.
   if (!currentLine.filename || !play) return;
   if (!game.classList.contains('scene-transition')) speakLine();
@@ -324,6 +336,7 @@ function journalEntry({ q, unlocked, number: n }) {
     '</ol>' + answerInfo(q) + '</div></details>';
 }
 
+let displayedGroups;
 function openJournal() {
   const { groups, count, total, temporary } = notebook(bank);
   $('#celebrate').hidden = !complete(count);
@@ -332,16 +345,26 @@ function openJournal() {
   bar.max = total;
   bar.value = count;
   $('#journal-count').textContent = '開放済み　' + count + ' / ' + total + ' 問';
-  genre.replaceChildren(new Option('すべてのジャンル', ''),
-    ...groups.map((g) => new Option(g.category, g.category)));
+  // Reopen the existing list when neither the saved history nor filters changed.
+  const reuse = displayedGroups === groups && !genre.value && !filter.checked;
+  if (displayedGroups !== groups) {
+    genre.replaceChildren(new Option('すべてのジャンル', ''),
+      ...groups.map((g) => new Option(g.category, g.category)));
+    displayedGroups = groups;
+  }
+  genre.value = '';
   filter.checked = false;
   function list() {
     const sections = groups
       .filter((g) => (!genre.value || g.category === genre.value) && (!filter.checked || g.count))
-      .map((g) => '<section><h3>' + icon('book') + escape(g.category) +
-        '<small>' + g.count + ' / ' + g.items.length + '</small></h3>' +
-        g.items.filter((item) => !filter.checked || item.unlocked).map(journalEntry).join('') +
-        '</section>').join('');
+      .map((g) => {
+        const items = filter.checked ? g.items.filter(item => item.unlocked) : g.items;
+        // Reserve space for the heading, locked rows and multiline questions offscreen.
+        const estimate = 45 + (items.length - g.count) * 44 + g.count * 80;
+        return '<section style="--estimate:' + estimate + 'px"><h3>' + icon('book') +
+          escape(g.category) + '<small>' + g.count + ' / ' + g.items.length + '</small></h3>' +
+          items.map(journalEntry).join('') + '</section>';
+      }).join('');
     const hint = !sections ? 'この条件で開放済みの問題はありません。' :
       !count ? '勉強会で問題に出会うと、ここで正解と解説を読み返せます。' : '';
     entries.innerHTML =
@@ -349,10 +372,15 @@ function openJournal() {
       (hint ? '<p>' + hint + '</p>' : '') + sections;
     entries.scrollTop = 0;
   }
-  genre.onchange = filter.onchange = list;
-  list();
+  if (reuse) {
+    for (const item of entries.querySelectorAll('details[open]')) item.open = false;
+  } else {
+    genre.onchange = filter.onchange = list;
+    list();
+  }
   audio.cue('paper');
   journal.showModal();
+  entries.scrollTop = 0;
 }
 $('#journal-back').onclick = () => journal.close();
 $('#entries').addEventListener('toggle', ({ target }) => {
@@ -366,7 +394,7 @@ function journals() {
   const { count, total } = memories(stories);
   return '<div class="journals">' +
     action('journal', icon('journal-icon') + '問題手帳<small>' +
-      notebook(bank).count + ' / ' + bank.length + ' 問</small>', 'journal-button') +
+      unlockedCount(bank) + ' / ' + bank.length + ' 問</small>', 'journal-button') +
     action('memories', icon('cup') + '思い出手帳<small>' +
       count + ' / ' + total + ' 場面</small>', 'memories-button') + '</div>';
 }
@@ -599,12 +627,11 @@ function showStory(story, phase) {
   const exit = page.querySelector('.story-link');
   exit.disabled = true;
   setTimeout(() => { exit.disabled = false; }, 800);
-  if (!seenScene(story.id, phase)) {
+  if (remember(story.id, phase)) {
     updatedBooks.add('memories');
     $('.story-heading p').classList.add('new-scene');
     $('.story-heading p').setAttribute('aria-label', '初めての' + sceneNames[phase]);
   }
-  remember(story.id, phase);
   converse([
     line('librarian', phase),
     line('detective', phase),
@@ -647,6 +674,8 @@ function render(initial = false, resume = false) {
         accent(mark, [{translate: '0 ' + offset + 'px'}, {translate: '0 0'}], 580);
       }
       const greetings = [line('librarian', 'start'), line('detective', 'start')];
+      warmPair(portraitsFor(greetings[1]));
+      warmScenes(presenter(firstSpeaker), 'question');
       const fade = $('.tea-cover').getAnimations?.().find(a => a.animationName === 'tea-dissolve');
       if (fade) {
         // Prepare the portraits behind the cover. Queue speech only once it has disappeared.
@@ -682,23 +711,29 @@ function render(initial = false, resume = false) {
     }
   } else if (phase === 'question') {
     page.innerHTML = question(q, n);
-    const fresh = !questionHistory()[0].has(q.id);
+    const { fresh, completed } = encounter(q.id, bank);
     if (fresh) updatedBooks.add('journal');
-    encounter(q.id);
-    justCompleted = fresh && complete(notebook(bank).count);
+    justCompleted = completed && complete(bank.length);
     converse([line(who, resume ? 'resume' : 'question')]);
+    warmPair(waiting);
+    warmScenes(who, 'correct', 'incorrect');
   } else if (phase === 'feedback') {
     const ok = q.answer === q.selected;
     page.innerHTML = feedback(q, n);
     audio.chime(ok);
     converse([line(who, ok ? 'correct' : 'incorrect'), line(other, 'explain')]);
+    if (session.last) warmScenes(who, session.reaction);
+    else if (session.pause) warmScenes('librarian', 'break');
+    else warmScenes(other, 'question');
   } else if (phase === 'break' || phase === 'tea') {
     showStory(currentStory, phase);
+    if (phase === 'break') warmScenes(other, 'resume');
   } else if (memory) {
     showStory(memory.story, memory.phase);
   } else if (phase === 'result') {
     page.innerHTML = summary();
     converse([line(who, session.reaction), line(other, session.reaction)]);
+    warmScenes('librarian', 'tea');
   }
   page.scrollTop = 0;
   if (!initial) $('#paper').focus({ preventScroll: true });
@@ -991,7 +1026,3 @@ try {
   error = '問題集を読み込めませんでした。ページを再読み込みしてください。';
 }
 render(true);
-async function preload(who) {
-  for (const pose of poses) await prepare(who, pose);
-}
-Object.keys(names).forEach(preload);
