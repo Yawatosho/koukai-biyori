@@ -1872,3 +1872,29 @@ dialog:has(.mute-all) h2 { margin-bottom: 6px; }
 .large #game .story #bubble:disabled { padding-bottom: 6.4cqw; }
 .large #entries summary, .large .entry-body :is(ol,p), .large dialog p:not(.volume-note),
 .large #memory-list h3, .large #memory-list button[data-scene] { font-size: 18px; }
+
+dialog:has(.guide) { padding: 22px min(6vw, 26px) 18px; }
+dialog:has(.guide) h2 { margin-bottom: 12px; }
+.guide { text-align: left; }
+.guide p { line-height: 1.65; margin: 0 0 .7em; text-wrap: pretty; }
+.guide ol {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 14px 0;
+  padding: 10px 0;
+  background: #eedcb652;
+  color: var(--deep);
+  list-style: none;
+  font-size: clamp(13px, 3.7vw, 15px);
+  font-weight: bold;
+}
+.guide li + li::before { content: '›'; color: #996930; margin-right: .65em; }
+.guide details { border-top: 1px solid #cead786e; }
+.guide details:last-child { border-bottom: 1px solid #cead786e; }
+.guide summary { min-height: 48px; color: var(--deep); font-weight: bold; }
+.guide summary svg { color: #996930; width: 1.24em; }
+.guide summary::after { margin-left: auto; }
+.guide strong { color: var(--deep); }
+.large .guide summary { font-size: 18px; }
+.large .guide ol { font-size: 16px; flex-wrap: wrap; }
