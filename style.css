@@ -102,10 +102,10 @@ summary:active,
   display: none !important;
 }
 #game {
-  width: min(100vw, 58vh, 555px);
-  width: min(100%, 58dvh, 555px);
+  width: min(100vw, 58vh, max(555px, 53.88vh));
+  width: min(100%, 58dvh, max(555px, 53.88dvh));
   height: 100%;
-  max-height: 1030px;
+
   position: relative;
   overflow: hidden;
   container-type: size;
