@@ -133,7 +133,9 @@ export function stopVoice() {
 export function say(line, done) {
   stopVoice();
   if (!active || !audible('voice') || !line) return false;
-  const track = new Audio(media('audio/' + encodeURIComponent(line.filename)));
+  const src = media('audio/' + encodeURIComponent(line.filename));
+  const revised = line.id === 'detective_start_01' && !src.startsWith('data:');
+  const track = new Audio(revised ? src + '?v=2' : src);
   if (voiceGain) {
     try {
       voiceSource = context.createMediaElementSource(track);

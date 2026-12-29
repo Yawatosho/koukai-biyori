@@ -3,7 +3,7 @@ import { encounter, notebook, remember, memories, chooseStory, seenScene,
 import { poses, portraitsFor, waiting } from './portraits.js?v=2';
 import { media, loadData } from './resources.js';
 import { Session, SESSION_SIZE, QUESTIONS_PER_HALF, choice, presenter, shuffle } from './game.js?v=7';
-import * as audio from './audio.js?v=12';
+import * as audio from './audio.js?v=13';
 
 const $ = (s) => document.querySelector(s);
 const game = $('#game'),
@@ -183,7 +183,7 @@ function deliver(play = true, first = false) {
   showPair(currentLine.portraits || portraitsFor(currentLine, lines.length === 0));
   // A manuscript line waits for a tap. Only the recorded greetings play and advance.
   if (!currentLine.filename || !play) return;
-  if (!game.classList.contains('opening-question')) speakLine();
+  if (!game.classList.contains('scene-transition')) speakLine();
 }
 function speakLine() {
   const canAdvance = lines.length || session.phase === 'intro';
@@ -200,38 +200,40 @@ function speakLine() {
   if (!voiced) advance(readTime + (closingGreeting ? 400 : 0));
 }
 // Fade just the dialogue and paper, keeping the office in place.
-async function openFirstQuestion() {
+async function changeScene(advance, pause = 0) {
   const opening = session;
   const animate = !reducedMotion.matches && page.animate;
   silence();
   if (animate) {
-    game.classList.add('opening-question');
-    await fadeQuestion(false);
+    game.classList.add('scene-transition');
+    await fadeScene(false, pause);
     if (session !== opening) return;
   }
-  session.start(bank, ...questionHistory());
+  advance();
   lockUntil = performance.now() + 330;
   render();
   if (animate) {
-    await fadeQuestion(true);
+    await fadeScene(true);
     if (session !== opening) return;
-    game.classList.remove('opening-question');
+    game.classList.remove('scene-transition');
     if (currentLine?.filename) speakLine();
   }
 }
-function fadeQuestion(entering) {
-  const elements = [page, bubble, $('#progress'), $('#detective'), $('#librarian')];
+function fadeScene(entering, delay = 0) {
+  const elements = [page, $('#progress'), $('#detective'), $('#librarian')];
+  // During a story the speech bubble already fades with the paper.
+  if (!page.contains(bubble)) elements.push(bubble);
   return Promise.all(elements.map(el => {
     const low = el.classList.contains('character') ? .72 : 0;
     const opacity = entering ? [low, 1] : [1, low];
     return el.animate({opacity}, {
-      duration: entering ? 360 : 240, easing: 'ease-in-out',
+      delay, duration: entering ? 360 : 240, easing: 'ease-in-out',
     }).finished.catch(() => {});
   }));
 }
 function nextLine() {
-  if (game.classList.contains('opening-question')) return;
-  if (session.phase === 'intro' && !lines.length) return openFirstQuestion();
+  if (game.classList.contains('scene-transition')) return;
+  if (session.phase === 'intro' && !lines.length) return changeScene(() => session.start(bank, ...questionHistory()));
   if (lines.length) accent(bubble.querySelector('svg'), [
     {transform: 'translateY(0)'}, {transform: 'translateY(2px)'}, {transform: 'translateY(0)'},
   ], 160);
@@ -648,7 +650,7 @@ page.addEventListener('scroll', updateOverflow, true);
 page.addEventListener('toggle', updateOverflow, true);
 new ResizeObserver(updateOverflow).observe(page);
 function returnHome() {
-  game.classList.remove('opening-question');
+  game.classList.remove('scene-transition');
   memory = null;
   celebration = null;
   session = new Session();
@@ -670,7 +672,7 @@ page.addEventListener('click', (e) => {
     memory.phase = 'tea';
     return render();
   }
-  if (!button || game.classList.contains('opening-question') || performance.now() < lockUntil) return;
+  if (!button || game.classList.contains('scene-transition') || performance.now() < lockUntil) return;
   const id = button.dataset.action;
   const resume = session.phase === 'break' && id === 'next';
   if (id === 'next') audio.cue('paper');
@@ -689,6 +691,10 @@ page.addEventListener('click', (e) => {
       celebration = 'session';
     } else {
       celebration = null;
+      if (session.phase === 'result' ||
+          (session.phase === 'feedback' && session.pause && !session.last)) {
+        return changeScene(() => session.next(), 420);
+      }
       session.next();
     }
   } else {
