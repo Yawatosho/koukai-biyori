@@ -183,23 +183,55 @@ function deliver(play = true, first = false) {
   showPair(currentLine.portraits || portraitsFor(currentLine, lines.length === 0));
   // A manuscript line waits for a tap. Only the recorded greetings play and advance.
   if (!currentLine.filename || !play) return;
+  if (!game.classList.contains('opening-question')) speakLine();
+}
+function speakLine() {
+  const canAdvance = lines.length || session.phase === 'intro';
   const advance = (delay) => {
     if (canAdvance) timer = setTimeout(advanceLine, delay);
     else if (session.phase === 'question') timer = setTimeout(() => showPair(waiting), delay);
   };
   const start = performance.now();
-  const readTime = Math.max(2050, text.length * 135);
+  const readTime = Math.max(2050, currentLine.text.length * 135);
+  const closingGreeting = session.phase === 'intro' && !lines.length;
   const voiced = audio.say(currentLine, () =>
-    advance(Math.max(360, readTime - (performance.now() - start))),
+    advance(Math.max(closingGreeting ? 750 : 360, readTime - (performance.now() - start))),
   );
-  if (!voiced) advance(readTime);
+  if (!voiced) advance(readTime + (closingGreeting ? 400 : 0));
+}
+// Fade just the dialogue and paper, keeping the office in place.
+async function openFirstQuestion() {
+  const opening = session;
+  const animate = !reducedMotion.matches && page.animate;
+  silence();
+  if (animate) {
+    game.classList.add('opening-question');
+    await fadeQuestion(false);
+    if (session !== opening) return;
+  }
+  session.start(bank, ...questionHistory());
+  lockUntil = performance.now() + 330;
+  render();
+  if (animate) {
+    await fadeQuestion(true);
+    if (session !== opening) return;
+    game.classList.remove('opening-question');
+    if (currentLine?.filename) speakLine();
+  }
+}
+function fadeQuestion(entering) {
+  const elements = [page, bubble, $('#progress'), $('#detective'), $('#librarian')];
+  return Promise.all(elements.map(el => {
+    const low = el.classList.contains('character') ? .72 : 0;
+    const opacity = entering ? [low, 1] : [1, low];
+    return el.animate({opacity}, {
+      duration: entering ? 360 : 240, easing: 'ease-in-out',
+    }).finished.catch(() => {});
+  }));
 }
 function nextLine() {
-  if (session.phase === 'intro' && !lines.length) {
-    session.start(bank, ...questionHistory());
-    lockUntil = performance.now() + 330;
-    return render();
-  }
+  if (game.classList.contains('opening-question')) return;
+  if (session.phase === 'intro' && !lines.length) return openFirstQuestion();
   if (lines.length) accent(bubble.querySelector('svg'), [
     {transform: 'translateY(0)'}, {transform: 'translateY(2px)'}, {transform: 'translateY(0)'},
   ], 160);
@@ -616,6 +648,7 @@ page.addEventListener('scroll', updateOverflow, true);
 page.addEventListener('toggle', updateOverflow, true);
 new ResizeObserver(updateOverflow).observe(page);
 function returnHome() {
+  game.classList.remove('opening-question');
   memory = null;
   celebration = null;
   session = new Session();
@@ -637,7 +670,7 @@ page.addEventListener('click', (e) => {
     memory.phase = 'tea';
     return render();
   }
-  if (!button || performance.now() < lockUntil) return;
+  if (!button || game.classList.contains('opening-question') || performance.now() < lockUntil) return;
   const id = button.dataset.action;
   const resume = session.phase === 'break' && id === 'next';
   if (id === 'next') audio.cue('paper');
