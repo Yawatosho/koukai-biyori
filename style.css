@@ -2088,3 +2088,23 @@ dialog:has(.guide) h2 { margin-bottom: 12px; }
   from { clip-path: polygon(100% 0, 146.48% -0.10%, 138.16% 9.35%, 131.35% 18.94%, 126.05% 28.65%, 122.26% 38.48%, 119.98% 48.44%, 119.20% 58.52%, 119.94% 68.73%, 122.19% 79.06%, 125.94% 89.52%, 131.20% 100.10%, 100% 100%); }
   to { clip-path: polygon(100% 0, -15.56% -0.10%, -23.87% 9.35%, -30.69% 18.94%, -35.99% 28.65%, -39.78% 38.48%, -42.06% 48.44%, -42.83% 58.52%, -42.10% 68.73%, -39.85% 79.06%, -36.10% 89.52%, -30.83% 100.10%, 100% 100%); }
 }
+
+.tap-effects {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow: clip;
+  pointer-events: none;
+}
+.tap-effects canvas, dialog > canvas {
+  position: fixed;
+  inset: auto;
+  pointer-events: none;
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+:root[data-wipe] .tap-effects { view-transition-name: tap-effects; }
+:root[data-wipe]::view-transition-group(tap-effects) { z-index: 2; }
+:root[data-wipe]::view-transition-old(tap-effects) { display: none; }

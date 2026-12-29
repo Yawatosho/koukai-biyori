@@ -3,6 +3,7 @@ import { encounter, notebook, remember, memories, chooseStory, seenScene,
 import { poses, portraitsFor, waiting } from './portraits.js?v=2';
 import { media, loadData } from './resources.js';
 import { Session, SESSION_SIZE, QUESTIONS_PER_HALF, choice, presenter, shuffle } from './game.js?v=7';
+import { showTap } from './tap.js?v=1';
 import * as audio from './audio.js?v=14';
 
 const $ = (s) => document.querySelector(s);
@@ -897,6 +898,26 @@ dialog.addEventListener('click', (e) => {
 });
 for (const key of ['about', 'menu', 'log']) $('#' + key).onclick = () => modal(key);
 $('#privacyOpen').onclick = () => $('#privacy').showModal();
+// One burst per completed press, even when a label forwards a second click.
+let tapPending = false;
+document.addEventListener('pointerdown', e => { tapPending = e.button === 0; }, true);
+document.addEventListener('pointercancel', () => { tapPending = false; }, true);
+document.addEventListener('click', e => {
+  if (!tapPending) return;
+  tapPending = false;
+  if (!e.detail || reducedMotion.matches || e.button !== 0) return;
+  const control = e.target.closest('button, summary, a, label, input');
+  if (control) {
+    if (control.matches(':disabled, input[type="range"]')) return;
+    if (control.dataset.action && performance.now() < lockUntil && page.contains(control)) return;
+    if (game.classList.contains('scene-transition') && (control === bubble || page.contains(control))) return;
+  } else {
+    const advancing = page.querySelector('.story-heading.revealing') ||
+      (!bubble.hidden && (session.phase === 'intro' || (lines.length && bubble.closest('.story'))));
+    if (!advancing || !game.contains(e.target) || game.classList.contains('scene-transition')) return;
+  }
+  showTap(e.clientX, e.clientY, game.clientWidth);
+}, true);
 // Check the target before a button can replace the scene or the speech text.
 game.addEventListener('click', (e) => {
   if (e.target.closest('button, a')) return;
